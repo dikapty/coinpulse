@@ -1,0 +1,36 @@
+{
+  "file": "2026-11-28-wlfi-token-plunges-nearly-60-and-usd1-depegs-in-severe-market-selloff.md",
+  "title": "WLFI Token Plunges Nearly 60% and USD1 Depegs in Severe Market Selloff",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "661 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "2 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "99% unique (most similar: 2026-09-30-bitcoin-slips-to-82-000-as-macro-economic-pressures-and-regulatory-cha.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 9,
+    "usefulness": 8,
+    "readability": 9,
+    "neutrality": 9,
+    "verdict": "A well-structured, objective report that effectively explains the mechanics of the market event without resorting to inflammatory language or speculation.",
+    "overall": 8.8
+  },
+  "word_count": 661,
+  "decision": "publish"
+}

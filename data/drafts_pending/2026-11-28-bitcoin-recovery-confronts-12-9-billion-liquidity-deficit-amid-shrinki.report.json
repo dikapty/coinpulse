@@ -1,0 +1,36 @@
+{
+  "file": "2026-11-28-bitcoin-recovery-confronts-12-9-billion-liquidity-deficit-amid-shrinki.md",
+  "title": "Bitcoin Recovery Confronts $12.9 Billion Liquidity Deficit Amid Shrinking USDT Supply",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "791 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "8 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "98% unique (most similar: 2026-10-28-bitcoin-applications-face-fee-drain-risks-linked-to-software-library-b.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 6,
+    "usefulness": 6,
+    "readability": 5,
+    "neutrality": 10,
+    "verdict": "The article maintains strong institutional neutrality, but it includes an egregious future-dated factual error (November 2026) and suffers from poor structure due to forced, irrelevant section transitions.",
+    "overall": 6.8
+  },
+  "word_count": 791,
+  "decision": "pending"
+}

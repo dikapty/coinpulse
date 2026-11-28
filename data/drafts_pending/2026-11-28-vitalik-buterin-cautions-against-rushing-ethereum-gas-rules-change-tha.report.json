@@ -1,0 +1,36 @@
+{
+  "file": "2026-11-28-vitalik-buterin-cautions-against-rushing-ethereum-gas-rules-change-tha.md",
+  "title": "Vitalik Buterin Cautions Against Rushing Ethereum Gas Rules Change That Risk Breaking Smart Contracts",
+  "checks": {
+    "length": {
+      "ok": false,
+      "detail": "582 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "1 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "98% unique (most similar: 2026-11-03-binance-internal-ai-exploit-led-to-6-34-billion-theft-as-token-illiqui.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 8,
+    "usefulness": 9,
+    "readability": 9,
+    "neutrality": 10,
+    "verdict": "The article is a well-structured, objective summary of a technical governance issue, though it relies on a single secondary source for verification of the primary event.",
+    "overall": 9.0
+  },
+  "word_count": 582,
+  "decision": "pending"
+}
