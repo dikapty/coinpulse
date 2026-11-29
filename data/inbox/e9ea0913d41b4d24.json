@@ -1,0 +1,11 @@
+{
+  "id": "e9ea0913d41b4d24",
+  "title": "Bitcoin Lightning fix targets funds routing nodes could lose after a crash",
+  "summary": "The LDK patch changes how affected routing nodes save recovery data, and operators can check the library in the build they run. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+  "source_name": "CryptoSlate",
+  "source_url": "https://cryptoslate.com/bitcoin-lightning-fix-targets-funds-routing-nodes-could-lose-after-a-crash/",
+  "category": "crypto",
+  "published": "2026-11-29T13:20:06+00:00",
+  "collected_at": "2026-11-29T21:01:55.355291+00:00",
+  "batch": "20261129-210154"
+}

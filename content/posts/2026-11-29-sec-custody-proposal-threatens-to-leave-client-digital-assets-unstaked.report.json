@@ -1,0 +1,36 @@
+{
+  "file": "2026-11-29-sec-custody-proposal-threatens-to-leave-client-digital-assets-unstaked.md",
+  "title": "SEC Custody Proposal Threatens to Leave Client Digital Assets Unstaked",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "649 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "2 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "99% unique (most similar: 2026-11-19-wall-street-increases-bitcoin-exposure-with-4-2-billion-q3-investment.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 4,
+    "usefulness": 7,
+    "readability": 8,
+    "neutrality": 9,
+    "verdict": "While well-structured and neutral, the article suffers from a fatal factual flaw by setting the story in November 2026—a date in the future—and treating an older 2023 SEC proposal as a future event.",
+    "overall": 7.0
+  },
+  "word_count": 649,
+  "decision": "publish"
+}

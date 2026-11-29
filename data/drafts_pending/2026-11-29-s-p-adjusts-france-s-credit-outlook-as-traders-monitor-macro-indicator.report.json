@@ -1,0 +1,36 @@
+{
+  "file": "2026-11-29-s-p-adjusts-france-s-credit-outlook-as-traders-monitor-macro-indicator.md",
+  "title": "S&P Adjusts France's Credit Outlook as Traders Monitor Macro Indicators",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "695 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "6 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "98% unique (most similar: 2026-11-22-bitcoin-falls-below-60-000-as-macro-pressures-and-liquidity-shift-to-f.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 4,
+    "usefulness": 3,
+    "readability": 4,
+    "neutrality": 8,
+    "verdict": "The article uses dense, repetitive word salad to shoehorn unrelated European banking news and Bitcoin speculation into a basic sovereign rating update.",
+    "overall": 4.8
+  },
+  "word_count": 695,
+  "decision": "pending"
+}

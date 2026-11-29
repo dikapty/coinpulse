@@ -1,0 +1,36 @@
+{
+  "file": "2026-11-29-world-liberty-financial-token-drops-over-60-in-a-week-as-extended-decl.md",
+  "title": "World Liberty Financial Token Drops Over 60% in a Week as Extended Decline Continues",
+  "checks": {
+    "length": {
+      "ok": false,
+      "detail": "579 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "3 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "98% unique (most similar: 2026-11-06-530-million-drained-from-bitcoin-and-ethereum-etfs-following-wall-stre.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 8,
+    "usefulness": 6,
+    "readability": 7,
+    "neutrality": 8,
+    "verdict": "The article is technically accurate and objective but suffers from repetitive filler that obfuscates the core market analysis.",
+    "overall": 7.3
+  },
+  "word_count": 579,
+  "decision": "pending"
+}
