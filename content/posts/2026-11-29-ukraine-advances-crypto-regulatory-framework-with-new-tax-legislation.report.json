@@ -1,0 +1,36 @@
+{
+  "file": "2026-11-29-ukraine-advances-crypto-regulatory-framework-with-new-tax-legislation.md",
+  "title": "Ukraine Advances Crypto Regulatory Framework With New Tax Legislation",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "813 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "3 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "99% unique (most similar: 2026-11-21-dbs-partners-with-jpmorgan-and-circle-to-enable-24-7-usdc-settlement.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 9,
+    "usefulness": 8,
+    "readability": 9,
+    "neutrality": 9,
+    "verdict": "A well-structured, objective summary that successfully bridges legislative updates with broader market context, though it relies heavily on secondary reporting.",
+    "overall": 8.8
+  },
+  "word_count": 813,
+  "decision": "publish"
+}

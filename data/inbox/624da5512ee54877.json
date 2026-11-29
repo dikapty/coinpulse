@@ -1,0 +1,11 @@
+{
+  "id": "624da5512ee54877",
+  "title": "Teaching an AI to translate into Lao broke its Thai translations",
+  "summary": "Together AI’s mixed training run used mostly Lao script on all 1,012 Lao test sentences and scored slightly above the base model on Thai. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+  "source_name": "CryptoSlate",
+  "source_url": "https://cryptoslate.com/teaching-an-ai-to-translate-into-lao-broke-its-thai-translations/",
+  "category": "crypto",
+  "published": "2026-11-28T21:30:09+00:00",
+  "collected_at": "2026-11-29T08:06:04.985192+00:00",
+  "batch": "20261129-080604"
+}
