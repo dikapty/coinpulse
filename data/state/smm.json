@@ -102,13 +102,14 @@
     "2026-11-26-south-korea-proposes-majority-bank-ownership-requirement-for-stablecoi",
     "2026-11-27-eba-report-reveals-usdt-dominates-borrowing-across-major-defi-protocol",
     "2026-11-27-bit-digital-faces-treasury-strain-after-borrowing-ethereum-assets-for-",
-    "2026-11-27-ai-usage-surges-as-revenue-growth-lags-behind-token-consumption"
+    "2026-11-27-ai-usage-surges-as-revenue-growth-lags-behind-token-consumption",
+    "2026-11-29-ukraine-advances-crypto-regulatory-framework-with-new-tax-legislation"
   ],
   "daily": {
     "2026-11-26": 2,
     "2026-11-27": 2,
     "2026-11-28": 3,
-    "2026-11-29": 1
+    "2026-11-29": 2
   },
   "polls": [
     "2026-10-21T05:52:21.201480+00:00",
@@ -121,12 +122,12 @@
     "2026-11-28": true,
     "2026-11-29": true
   },
-  "last_post_ts": 1795915467.354015,
+  "last_post_ts": 1795948771.972628,
   "articles_today": {
-    "2026-11-25": 1,
     "2026-11-26": 1,
     "2026-11-27": 1,
-    "2026-11-28": 2
+    "2026-11-28": 2,
+    "2026-11-29": 1
   },
   "last_digest_week": "2026-W43"
 }
