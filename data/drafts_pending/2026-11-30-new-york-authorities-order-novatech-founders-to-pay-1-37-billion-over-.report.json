@@ -1,0 +1,36 @@
+{
+  "file": "2026-11-30-new-york-authorities-order-novatech-founders-to-pay-1-37-billion-over-.md",
+  "title": "New York Authorities Order NovaTech Founders to Pay $1.37 Billion Over Crypto Ponzi Scheme",
+  "checks": {
+    "length": {
+      "ok": false,
+      "detail": "536 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "4 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "98% unique (most similar: 2026-10-25-uae-led-global-operation-flags-39-billion-linked-to-crypto-and-online-.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": false,
+      "detail": "guaranteed"
+    }
+  },
+  "score": {
+    "facts": 9,
+    "usefulness": 8,
+    "readability": 9,
+    "neutrality": 10,
+    "verdict": "A clear, highly objective news summary that effectively balances regulatory context with the hard facts of the legal judgment, though it relies heavily on a single secondary news source.",
+    "overall": 9.0
+  },
+  "word_count": 536,
+  "decision": "pending"
+}

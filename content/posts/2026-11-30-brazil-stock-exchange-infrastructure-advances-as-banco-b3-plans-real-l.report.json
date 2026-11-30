@@ -1,0 +1,36 @@
+{
+  "file": "2026-11-30-brazil-stock-exchange-infrastructure-advances-as-banco-b3-plans-real-l.md",
+  "title": "Brazil Stock Exchange Infrastructure Advances as Banco B3 Plans Real-Linked Stablecoin",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "629 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "2 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "99% unique (most similar: 2026-11-12-bitcoin-cash-and-carry-returns-fall-behind-borrowing-costs-as-hedged-s.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 9,
+    "usefulness": 8,
+    "readability": 7,
+    "neutrality": 9,
+    "verdict": "A factually grounded and neutral piece of market infrastructure reporting, though slightly repetitive in its structural explanations.",
+    "overall": 8.3
+  },
+  "word_count": 629,
+  "decision": "publish"
+}

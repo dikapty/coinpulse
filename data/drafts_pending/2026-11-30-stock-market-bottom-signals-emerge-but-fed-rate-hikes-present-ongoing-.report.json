@@ -1,0 +1,36 @@
+{
+  "file": "2026-11-30-stock-market-bottom-signals-emerge-but-fed-rate-hikes-present-ongoing-.md",
+  "title": "Stock Market Bottom Signals Emerge, But Fed Rate Hikes Present Ongoing Wild Card",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "610 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "6 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "96% unique (most similar: 2026-11-20-tech-sell-off-deepens-as-white-house-threats-fail-to-halt-market-decli.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 6,
+    "usefulness": 4,
+    "readability": 5,
+    "neutrality": 9,
+    "verdict": "The piece reads like a repetitive, AI-generated aggregate that regurgitates basic economic principles without offering hard market data, specific technical indicators, or real analytical substance.",
+    "overall": 6.0
+  },
+  "word_count": 610,
+  "decision": "pending"
+}
