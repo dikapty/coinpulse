@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-01-donald-trump-backed-usd1-price-recovery-masks-105-million-dolomite-liq.md",
+  "title": "Donald Trump-Backed USD1 Price Recovery Masks $105 Million Dolomite Liquidity Crisis",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "678 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "1 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "98% unique (most similar: 2026-11-06-530-million-drained-from-bitcoin-and-ethereum-etfs-following-wall-stre.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 7,
+    "usefulness": 8,
+    "readability": 6,
+    "neutrality": 8,
+    "verdict": "A detailed and neutral breakdown of DeFi systemic risk, but it suffers from excessive narrative padding, repetitive phrasing, and reliance on an unverified futuristic dateline.",
+    "overall": 7.3
+  },
+  "word_count": 678,
+  "decision": "publish"
+}

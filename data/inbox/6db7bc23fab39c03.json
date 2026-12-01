@@ -1,0 +1,11 @@
+{
+  "id": "6db7bc23fab39c03",
+  "title": "This AI Chatbot Can Process Encrypted Prompts—But Don't Share Your Secrets With It Just Yet",
+  "summary": "Belfort Labs' new chatbot uses fully homomorphic encryption to process data without decrypting it, although its public research preview still lacks the privacy guarantees needed to handle sensitive personal information.",
+  "source_name": "Decrypt",
+  "source_url": "https://decrypt.co/384276/ai-chatbot-process-encrypted-prompts-dont-share-your-secrets",
+  "category": "crypto",
+  "published": "2026-11-30T22:46:03+00:00",
+  "collected_at": "2026-12-01T03:20:58.494032+00:00",
+  "batch": "20261201-032058"
+}

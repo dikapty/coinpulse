@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-01-cybersecurity-stocks-rally-amid-unverified-rumors-of-ai-encryption-bre.md",
+  "title": "Cybersecurity Stocks Rally Amid Unverified Rumors of AI Encryption Breakthroughs",
+  "checks": {
+    "length": {
+      "ok": false,
+      "detail": "543 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "5 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "97% unique (most similar: 2026-10-23-spot-bitcoin-etfs-saw-capital-outflows-in-7-of-8-market-crashes-dwf-la.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 4,
+    "usefulness": 5,
+    "readability": 6,
+    "neutrality": 9,
+    "verdict": "The article maintains strong neutrality but suffers from repetitive writing, a complete lack of hard metrics, and an impossible future date (November 30, 2026).",
+    "overall": 6.0
+  },
+  "word_count": 543,
+  "decision": "pending"
+}
