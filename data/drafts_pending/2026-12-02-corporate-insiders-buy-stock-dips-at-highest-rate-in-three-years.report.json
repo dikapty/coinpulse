@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-02-corporate-insiders-buy-stock-dips-at-highest-rate-in-three-years.md",
+  "title": "Corporate Insiders Buy Stock Dips at Highest Rate in Three Years",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "623 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "9 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "96% unique (most similar: 2026-10-05-global-markets-diverge-on-shifting-interest-rate-expectations-and-regi.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 4,
+    "usefulness": 5,
+    "readability": 6,
+    "neutrality": 7,
+    "verdict": "The article relies on questionable future dating (November/December 2026), lacks hard statistical data to back its primary headline, and stitches together unrelated headlines into an overly padded summary.",
+    "overall": 5.5
+  },
+  "word_count": 623,
+  "decision": "pending"
+}

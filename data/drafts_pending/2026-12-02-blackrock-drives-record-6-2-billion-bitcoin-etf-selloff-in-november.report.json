@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-02-blackrock-drives-record-6-2-billion-bitcoin-etf-selloff-in-november.md",
+  "title": "BlackRock Drives Record $6.2 Billion Bitcoin ETF Selloff in November",
+  "checks": {
+    "length": {
+      "ok": false,
+      "detail": "562 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "6 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "98% unique (most similar: 2026-11-11-bitcoin-rainbow-chart-projects-wide-valuation-range-for-december-2026.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 4,
+    "usefulness": 5,
+    "readability": 7,
+    "neutrality": 9,
+    "verdict": "The piece reads reasonably well and maintains neutrality, but it relies on an improbable future timeline (December 2026) and conflates institutional ETF flows with irrelevant retail altcoin news to pad its content.",
+    "overall": 6.3
+  },
+  "word_count": 562,
+  "decision": "pending"
+}

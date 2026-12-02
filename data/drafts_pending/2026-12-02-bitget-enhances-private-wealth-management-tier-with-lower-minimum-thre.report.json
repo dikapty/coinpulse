@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-02-bitget-enhances-private-wealth-management-tier-with-lower-minimum-thre.md",
+  "title": "Bitget Enhances Private Wealth Management Tier with Lower Minimum Threshold for Stablecoin Yields",
+  "checks": {
+    "length": {
+      "ok": false,
+      "detail": "562 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "4 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "98% unique (most similar: 2026-10-07-s-p-500-touches-record-highs-amid-macro-pressures-as-crypto-markets-fa.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 6,
+    "usefulness": 7,
+    "readability": 7,
+    "neutrality": 9,
+    "verdict": "The article is overly repetitive and contains a glaring factual error regarding the publication date, but it successfully avoids hype and clearly explains the strategic market context behind the news.",
+    "overall": 7.3
+  },
+  "word_count": 562,
+  "decision": "pending"
+}
