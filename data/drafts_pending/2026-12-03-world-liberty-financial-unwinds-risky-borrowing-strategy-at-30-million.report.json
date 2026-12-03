@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-03-world-liberty-financial-unwinds-risky-borrowing-strategy-at-30-million.md",
+  "title": "World Liberty Financial Unwinds Risky Borrowing Strategy at $30 Million Cost",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "692 words (min 600)"
+    },
+    "sources": {
+      "ok": false,
+      "detail": "2 links, sources section: False"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "99% unique (most similar: 2026-11-21-aave-faces-liquidity-constraints-following-multi-billion-dollar-usdc-b.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 8,
+    "usefulness": 9,
+    "readability": 9,
+    "neutrality": 9,
+    "verdict": "A concise and professional analysis that effectively contextualizes a specific corporate action within broader DeFi market trends while maintaining editorial distance.",
+    "overall": 8.8
+  },
+  "word_count": 692,
+  "decision": "pending"
+}

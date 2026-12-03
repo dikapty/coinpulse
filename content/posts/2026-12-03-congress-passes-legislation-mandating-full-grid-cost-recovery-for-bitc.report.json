@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-03-congress-passes-legislation-mandating-full-grid-cost-recovery-for-bitc.md",
+  "title": "Congress Passes Legislation Mandating Full Grid Cost Recovery for Bitcoin Miners and Data Centers",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "781 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "3 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "99% unique (most similar: 2026-11-05-federal-judge-questions-cftc-authority-over-stock-perpetual-futures-ma.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 6,
+    "usefulness": 7,
+    "readability": 8,
+    "neutrality": 9,
+    "verdict": "The article effectively summarizes the legislative implications but suffers from a disjointed structure by abruptly shifting to unrelated corporate treasury and exchange governance topics in the final section.",
+    "overall": 7.5
+  },
+  "word_count": 781,
+  "decision": "publish"
+}

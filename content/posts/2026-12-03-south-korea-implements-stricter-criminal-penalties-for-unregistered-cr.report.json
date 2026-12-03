@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-03-south-korea-implements-stricter-criminal-penalties-for-unregistered-cr.md",
+  "title": "South Korea Implements Stricter Criminal Penalties for Unregistered Cross-Border Crypto Services",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "752 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "1 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "99% unique (most similar: 2026-11-26-south-korea-proposes-majority-bank-ownership-requirement-for-stablecoi.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 8,
+    "usefulness": 9,
+    "readability": 8,
+    "neutrality": 9,
+    "verdict": "This is a high-quality, professional brief that provides necessary regulatory context without resorting to sensationalism or speculation.",
+    "overall": 8.5
+  },
+  "word_count": 752,
+  "decision": "publish"
+}
