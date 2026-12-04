@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-04-bitcoin-drops-toward-50-000-as-commodity-strategist-warns-of-market-co.md",
+  "title": "Bitcoin Drops Toward $50,000 as Commodity Strategist Warns of Market Conditions for Bottom",
+  "checks": {
+    "length": {
+      "ok": false,
+      "detail": "546 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "9 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "98% unique (most similar: 2026-11-04-bitcoin-price-volatility-increases-as-election-results-point-toward-de.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 2,
+    "usefulness": 4,
+    "readability": 7,
+    "neutrality": 8,
+    "verdict": "The article severely fails basic fact-checking by citing an impossible future date (December 2026) alongside an inaccurate 17-year timeline for Bitcoin's existence, while relying heavily on vague, aggregated fluff rather than concrete market data.",
+    "overall": 5.3
+  },
+  "word_count": 546,
+  "decision": "pending"
+}

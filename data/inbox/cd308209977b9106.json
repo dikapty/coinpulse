@@ -1,0 +1,11 @@
+{
+  "id": "cd308209977b9106",
+  "title": "Google to Block Certain Elliptic Curve Cryptography Certificates: What It Means for Bitcoin",
+  "summary": "Google plans to stop trusting certain digital certificates in March as quantum fears rattle crypto markets. Bitcoin uses a different mathematical curve with the same underlying digital signature algorithm.",
+  "source_name": "Decrypt",
+  "source_url": "https://decrypt.co/384555/google-block-elliptic-curve-cryptography-what-means-bitcoin",
+  "category": "crypto",
+  "published": "2026-12-04T16:57:10+00:00",
+  "collected_at": "2026-12-04T21:16:44.706719+00:00",
+  "batch": "20261204-211644"
+}
