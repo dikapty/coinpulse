@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-04-bitcoin-downturn-and-wall-street-shift-expose-microstrategy-s-record-u.md",
+  "title": "Bitcoin Downturn and Wall Street Shift Expose MicroStrategy's Record Unrealized Losses",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "689 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "8 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "99% unique (most similar: 2026-11-24-xrp-faces-record-monthly-decline-as-cryptocurrency-market-volatility-i.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 4,
+    "usefulness": 4,
+    "readability": 6,
+    "neutrality": 8,
+    "verdict": "The piece lacks critical core metrics—omitting MicroStrategy's actual dollar-denominated losses, entry prices, and current Bitcoin valuations—while weaving in irrelevant promotional token updates and using futuristic baseline dates.",
+    "overall": 5.5
+  },
+  "word_count": 689,
+  "decision": "pending"
+}

@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-04-anthropic-stock-reaches-record-high-amid-rising-market-cybersecurity-f.md",
+  "title": "Anthropic Stock Reaches Record High Amid Rising Market Cybersecurity Fears",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "657 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "8 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "98% unique (most similar: 2026-11-20-tech-sell-off-deepens-as-white-house-threats-fail-to-halt-market-decli.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 1,
+    "usefulness": 2,
+    "readability": 5,
+    "neutrality": 8,
+    "verdict": "The article is severely compromised by a fundamental factual error—treating Anthropic, a private company, as a publicly traded stock—and relies on hallucinated future dates (December 2026) alongside spurious thematic connections.",
+    "overall": 4.0
+  },
+  "word_count": 657,
+  "decision": "pending"
+}
