@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-05-president-trump-signs-new-permitting-law-to-accelerate-federal-energy-.md",
+  "title": "President Trump Signs New Permitting Law to Accelerate Federal Energy Infrastructure",
+  "checks": {
+    "length": {
+      "ok": false,
+      "detail": "557 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "2 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "98% unique (most similar: 2026-11-26-nvidia-volatility-exposes-key-structural-risks-in-single-stock-etfs.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 4,
+    "usefulness": 5,
+    "readability": 6,
+    "neutrality": 8,
+    "verdict": "The article relies on broad, repetitive generalizations without providing the actual name of the law, specific statutory deadlines, vote counts, or direct quotes, making it sound like generic corporate PR rather than precise financial journalism.",
+    "overall": 5.8
+  },
+  "word_count": 557,
+  "decision": "pending"
+}

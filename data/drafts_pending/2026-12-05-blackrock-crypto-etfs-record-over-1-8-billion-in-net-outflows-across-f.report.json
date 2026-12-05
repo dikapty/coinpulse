@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-05-blackrock-crypto-etfs-record-over-1-8-billion-in-net-outflows-across-f.md",
+  "title": "BlackRock Crypto ETFs Record Over $1.8 Billion in Net Outflows Across Five Trading Days",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "723 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "9 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "98% unique (most similar: 2026-10-31-binance-hackers-deploy-novel-laundering-tactics-as-stolen-crypto-funds.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 4,
+    "usefulness": 5,
+    "readability": 4,
+    "neutrality": 6,
+    "verdict": "The article relies heavily on low-quality aggregated sources, mixes completely unrelated news items into a repetitive structure, and confuses a future date (December 2026) while mischaracterizing standard ETF redemptions.",
+    "overall": 4.8
+  },
+  "word_count": 723,
+  "decision": "pending"
+}

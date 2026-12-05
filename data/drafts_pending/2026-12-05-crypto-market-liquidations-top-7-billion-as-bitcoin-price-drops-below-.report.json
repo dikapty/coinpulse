@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-05-crypto-market-liquidations-top-7-billion-as-bitcoin-price-drops-below-.md",
+  "title": "Crypto Market Liquidations Top $7 Billion as Bitcoin Price Drops Below $42,000",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "746 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "4 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "99% unique (most similar: 2026-10-09-bitcoin-drops-toward-80-000-as-liquidations-top-1-billion-following-bu.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 4,
+    "usefulness": 6,
+    "readability": 7,
+    "neutrality": 8,
+    "verdict": "The article combines decent structural clarity with severe factual flaws, most notably setting the news in December 2026 and stitching together unrelated source topics into a cohesive but misleading narrative.",
+    "overall": 6.3
+  },
+  "word_count": 746,
+  "decision": "pending"
+}

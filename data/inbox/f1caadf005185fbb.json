@@ -1,0 +1,11 @@
+{
+  "id": "f1caadf005185fbb",
+  "title": "Eclair’s Lightning security patch requires Bitcoin Core 32.x",
+  "summary": "Eclair 0.14.8 fixes a crash during payment cleanup after a restart and follows a patch for bugs that could force channels to close. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+  "source_name": "CryptoSlate",
+  "source_url": "https://cryptoslate.com/eclairs-lightning-security-patch-requires-bitcoin-core-32-x/",
+  "category": "crypto",
+  "published": "2026-12-05T18:20:37+00:00",
+  "collected_at": "2026-12-05T21:00:33.575940+00:00",
+  "batch": "20261205-210032"
+}
