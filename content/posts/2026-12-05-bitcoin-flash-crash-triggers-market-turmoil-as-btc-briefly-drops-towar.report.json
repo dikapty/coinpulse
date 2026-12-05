@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-05-bitcoin-flash-crash-triggers-market-turmoil-as-btc-briefly-drops-towar.md",
+  "title": "Bitcoin Flash Crash Triggers Market Turmoil as BTC Briefly Drops Toward $42,000",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "682 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "9 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "98% unique (most similar: 2026-09-30-crypto-market-shifts-new-investment-vehicles-debut-alongside-governanc.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 6,
+    "usefulness": 8,
+    "readability": 9,
+    "neutrality": 9,
+    "verdict": "The article is well-structured and highly readable, but it relies on an unverified future date (December 4, 2026) and attributes macro market shifts to overly speculative technical events.",
+    "overall": 8.0
+  },
+  "word_count": 682,
+  "decision": "publish"
+}

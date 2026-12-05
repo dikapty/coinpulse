@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-05-bitwise-outlines-staking-redemption-strategy-for-solana-etf-bsol.md",
+  "title": "Bitwise Outlines Staking Redemption Strategy for Solana ETF (BSOL)",
+  "checks": {
+    "length": {
+      "ok": false,
+      "detail": "490 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "2 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "97% unique (most similar: 2026-10-31-banking-sector-faces-349b-risk-from-private-credit-s-cashless-loan-int.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 8,
+    "usefulness": 9,
+    "readability": 9,
+    "neutrality": 10,
+    "verdict": "An exceptionally clear, objective, and analytically rich piece of financial journalism that effectively explains the operational mechanics behind crypto ETF redemptions.",
+    "overall": 9.0
+  },
+  "word_count": 490,
+  "decision": "pending"
+}
