@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-06-trump-media-transfers-25-million-to-cover-margin-call-on-bitcoin-backe.md",
+  "title": "Trump Media Transfers $25 Million to Cover Margin Call on Bitcoin-Backed Loan",
+  "checks": {
+    "length": {
+      "ok": false,
+      "detail": "550 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "1 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "99% unique (most similar: 2026-12-05-bitcoin-flash-crash-triggers-market-turmoil-as-btc-briefly-drops-towar.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 4,
+    "usefulness": 7,
+    "readability": 8,
+    "neutrality": 8,
+    "verdict": "While the article clearly explains the mechanics of crypto-collateralized corporate loans, it relies on a future dateline (December 2026) and includes an awkward 'This is not financial advice' disclaimer that disrupts professional news flow.",
+    "overall": 6.8
+  },
+  "word_count": 550,
+  "decision": "pending"
+}

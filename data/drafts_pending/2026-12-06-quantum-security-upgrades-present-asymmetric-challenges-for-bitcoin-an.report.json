@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-06-quantum-security-upgrades-present-asymmetric-challenges-for-bitcoin-an.md",
+  "title": "Quantum Security Upgrades Present Asymmetric Challenges for Bitcoin and Ethereum",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "803 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "6 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "97% unique (most similar: 2026-09-29-bitget-resumes-bitcoin-withdrawals-following-387-million-hack-as-ether.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 4,
+    "usefulness": 7,
+    "readability": 6,
+    "neutrality": 9,
+    "verdict": "While the core technical comparison between Bitcoin and Ethereum's post-quantum challenges is accurate and balanced, the article's credibility is severely damaged by a nonsensical future date hallucination (December 2026) and forced, repetitive anchor-text links.",
+    "overall": 6.5
+  },
+  "word_count": 803,
+  "decision": "pending"
+}

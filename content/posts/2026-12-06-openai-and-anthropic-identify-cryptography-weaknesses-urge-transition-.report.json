@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-06-openai-and-anthropic-identify-cryptography-weaknesses-urge-transition-.md",
+  "title": "OpenAI and Anthropic Identify Cryptography Weaknesses, Urge Transition to Post-Quantum Standards",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "729 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "6 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "95% unique (most similar: 2026-10-27-ripple-secures-final-occ-approval-to-establish-national-trust-bank-for.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 9,
+    "usefulness": 8,
+    "readability": 7,
+    "neutrality": 10,
+    "verdict": "A well-balanced and objective report on AI-discovered cryptographic weaknesses, though it suffers slightly from wordy, repetitive phrasing.",
+    "overall": 8.5
+  },
+  "word_count": 729,
+  "decision": "publish"
+}

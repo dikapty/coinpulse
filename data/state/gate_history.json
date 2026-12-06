@@ -1834,5 +1834,23 @@
     "title": "President Trump Signs New Permitting Law to Accelerate Federal Energy Infrastructure",
     "decision": "pending",
     "score": 5.8
+  },
+  {
+    "file": "2026-12-06-openai-and-anthropic-identify-cryptography-weaknesses-urge-transition-.md",
+    "title": "OpenAI and Anthropic Identify Cryptography Weaknesses, Urge Transition to Post-Quantum Standards",
+    "decision": "publish",
+    "score": 8.5
+  },
+  {
+    "file": "2026-12-06-quantum-security-upgrades-present-asymmetric-challenges-for-bitcoin-an.md",
+    "title": "Quantum Security Upgrades Present Asymmetric Challenges for Bitcoin and Ethereum",
+    "decision": "pending",
+    "score": 6.5
+  },
+  {
+    "file": "2026-12-06-trump-media-transfers-25-million-to-cover-margin-call-on-bitcoin-backe.md",
+    "title": "Trump Media Transfers $25 Million to Cover Margin Call on Bitcoin-Backed Loan",
+    "decision": "pending",
+    "score": 6.8
   }
 ]
