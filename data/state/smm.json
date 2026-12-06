@@ -109,13 +109,14 @@
     "2026-12-03-south-korea-implements-stricter-criminal-penalties-for-unregistered-cr",
     "2026-12-03-congress-passes-legislation-mandating-full-grid-cost-recovery-for-bitc",
     "2026-12-05-quantum-vulnerability-debate-highlights-security-migration-challenges-",
-    "2026-12-06-openai-and-anthropic-identify-cryptography-weaknesses-urge-transition-"
+    "2026-12-06-openai-and-anthropic-identify-cryptography-weaknesses-urge-transition-",
+    "2026-12-05-bitcoin-flash-crash-triggers-market-turmoil-as-btc-briefly-drops-towar"
   ],
   "daily": {
     "2026-12-03": 1,
     "2026-12-04": 3,
     "2026-12-05": 2,
-    "2026-12-06": 2
+    "2026-12-06": 3
   },
   "polls": [
     "2026-10-21T05:52:21.201480+00:00",
@@ -128,11 +129,11 @@
     "2026-12-05": true,
     "2026-12-06": true
   },
-  "last_post_ts": 1796553258.621152,
+  "last_post_ts": 1796585003.990747,
   "articles_today": {
     "2026-12-04": 2,
     "2026-12-05": 1,
-    "2026-12-06": 1
+    "2026-12-06": 2
   },
   "last_digest_week": "2026-W43"
 }
