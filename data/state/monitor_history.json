@@ -1,19 +1,6 @@
 [
   {
     "date": "2026-11-06",
-    "collected": 0,
-    "written": 0,
-    "approved": 0,
-    "published": 0,
-    "pending_review": 16,
-    "rejected": 0,
-    "inbox_backlog": 3385,
-    "total_posts": 81,
-    "site_online": true,
-    "llm_budget_left": 18
-  },
-  {
-    "date": "2026-11-06",
     "collected": 25,
     "written": 2,
     "approved": 0,
@@ -1168,5 +1155,18 @@
     "total_posts": 149,
     "site_online": true,
     "llm_budget_left": 9
+  },
+  {
+    "date": "2026-12-06",
+    "collected": 48,
+    "written": 5,
+    "approved": 3,
+    "published": 3,
+    "pending_review": 16,
+    "rejected": 0,
+    "inbox_backlog": 5740,
+    "total_posts": 151,
+    "site_online": true,
+    "llm_budget_left": 3
   }
 ]

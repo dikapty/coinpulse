@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-06-investors-face-dual-uncertainty-as-ai-growth-meets-federal-reserve-rat.md",
+  "title": "Investors Face Dual Uncertainty as AI Growth Meets Federal Reserve Rate Policy",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "883 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "3 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "98% unique (most similar: 2026-10-22-bitcoin-etf-inflows-surge-amid-warnings-of-potential-market-volatility.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 9,
+    "usefulness": 8,
+    "readability": 9,
+    "neutrality": 9,
+    "verdict": "A well-structured, professional synthesis of current market pressures that maintains analytical distance while providing essential context for the discussed topics.",
+    "overall": 8.8
+  },
+  "word_count": 883,
+  "decision": "publish"
+}
