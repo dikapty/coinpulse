@@ -110,13 +110,14 @@
     "2026-12-03-congress-passes-legislation-mandating-full-grid-cost-recovery-for-bitc",
     "2026-12-05-quantum-vulnerability-debate-highlights-security-migration-challenges-",
     "2026-12-06-openai-and-anthropic-identify-cryptography-weaknesses-urge-transition-",
-    "2026-12-05-bitcoin-flash-crash-triggers-market-turmoil-as-btc-briefly-drops-towar"
+    "2026-12-05-bitcoin-flash-crash-triggers-market-turmoil-as-btc-briefly-drops-towar",
+    "2026-12-07-kraken-parent-payward-secures-conditional-occ-approval-for-national-tr"
   ],
   "daily": {
     "2026-12-04": 3,
     "2026-12-05": 2,
     "2026-12-06": 3,
-    "2026-12-07": 1
+    "2026-12-07": 2
   },
   "polls": [
     "2026-10-21T05:52:21.201480+00:00",
@@ -129,11 +130,12 @@
     "2026-12-06": true,
     "2026-12-07": true
   },
-  "last_post_ts": 1796608564.357116,
+  "last_post_ts": 1796643965.674325,
   "articles_today": {
     "2026-12-04": 2,
     "2026-12-05": 1,
-    "2026-12-06": 2
+    "2026-12-06": 2,
+    "2026-12-07": 1
   },
   "last_digest_week": "2026-W43"
 }
