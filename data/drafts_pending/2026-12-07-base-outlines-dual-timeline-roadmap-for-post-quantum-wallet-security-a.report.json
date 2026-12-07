@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-07-base-outlines-dual-timeline-roadmap-for-post-quantum-wallet-security-a.md",
+  "title": "Base Outlines Dual-Timeline Roadmap for Post-Quantum Wallet Security and Ethereum Withdrawals",
+  "checks": {
+    "length": {
+      "ok": false,
+      "detail": "469 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "3 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "97% unique (most similar: 2026-09-30-crypto-market-shifts-new-investment-vehicles-debut-alongside-governanc.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 10,
+    "usefulness": 7,
+    "readability": 6,
+    "neutrality": 9,
+    "verdict": "The article is technically accurate and unbiased, but it suffers from repetitive structural fluff and lacks deep technical context on the specific post-quantum algorithms being deployed.",
+    "overall": 8.0
+  },
+  "word_count": 469,
+  "decision": "pending"
+}

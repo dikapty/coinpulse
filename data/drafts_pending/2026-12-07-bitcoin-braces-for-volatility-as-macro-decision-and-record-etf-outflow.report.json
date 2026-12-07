@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-07-bitcoin-braces-for-volatility-as-macro-decision-and-record-etf-outflow.md",
+  "title": "Bitcoin Braces for Volatility as Macro Decision and Record ETF Outflows Converge",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "664 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "6 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "98% unique (most similar: 2026-11-03-bitcoin-drops-alongside-treasury-yields-as-80-000-recovery-attempt-fai.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 4,
+    "usefulness": 5,
+    "readability": 6,
+    "neutrality": 9,
+    "verdict": "The article uses futuristic fake/hallucinated dates (December 2026 Fed meetings) and relies on vague generalizations with repetitive structure, severely undermining its credibility.",
+    "overall": 6.0
+  },
+  "word_count": 664,
+  "decision": "pending"
+}

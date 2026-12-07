@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-07-kraken-parent-payward-secures-conditional-occ-approval-for-national-tr.md",
+  "title": "Kraken Parent Payward Secures Conditional OCC Approval for National Trust Bank",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "656 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "2 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "98% unique (most similar: 2026-10-27-ripple-secures-final-occ-approval-to-establish-national-trust-bank-for.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 6,
+    "usefulness": 8,
+    "readability": 7,
+    "neutrality": 10,
+    "verdict": "While neutral and highly contextualized, the article is dinged on facts due to an erroneous future date (December 6, 2026) and exhibits noticeable structural repetition.",
+    "overall": 7.8
+  },
+  "word_count": 656,
+  "decision": "publish"
+}
