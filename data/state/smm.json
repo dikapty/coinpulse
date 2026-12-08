@@ -111,13 +111,14 @@
     "2026-12-05-quantum-vulnerability-debate-highlights-security-migration-challenges-",
     "2026-12-06-openai-and-anthropic-identify-cryptography-weaknesses-urge-transition-",
     "2026-12-05-bitcoin-flash-crash-triggers-market-turmoil-as-btc-briefly-drops-towar",
-    "2026-12-07-kraken-parent-payward-secures-conditional-occ-approval-for-national-tr"
+    "2026-12-07-kraken-parent-payward-secures-conditional-occ-approval-for-national-tr",
+    "2026-12-06-investors-face-dual-uncertainty-as-ai-growth-meets-federal-reserve-rat"
   ],
   "daily": {
     "2026-12-05": 2,
     "2026-12-06": 3,
     "2026-12-07": 2,
-    "2026-12-08": 1
+    "2026-12-08": 2
   },
   "polls": [
     "2026-10-21T05:52:21.201480+00:00",
@@ -130,12 +131,12 @@
     "2026-12-07": true,
     "2026-12-08": true
   },
-  "last_post_ts": 1796701145.040932,
+  "last_post_ts": 1796748857.42035,
   "articles_today": {
-    "2026-12-04": 2,
     "2026-12-05": 1,
     "2026-12-06": 2,
-    "2026-12-07": 1
+    "2026-12-07": 1,
+    "2026-12-08": 1
   },
   "last_digest_week": "2026-W43"
 }
