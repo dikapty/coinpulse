@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-08-elon-musk-urged-to-acquire-strategy-in-proposed-deal-to-gain-discounte.md",
+  "title": "Elon Musk Urged to Acquire Strategy in Proposed Deal to Gain Discounted Bitcoin Reserves",
+  "checks": {
+    "length": {
+      "ok": false,
+      "detail": "594 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "6 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "97% unique (most similar: 2026-11-11-bitcoin-rainbow-chart-projects-wide-valuation-range-for-december-2026.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 4,
+    "usefulness": 3,
+    "readability": 6,
+    "neutrality": 8,
+    "verdict": "The article relies on a questionable premise—incorrectly referring to MicroStrategy as simply 'Strategy'—and pads a basic internet rumor with irrelevant data like the 'Bitcoin Rainbow Chart' rather than providing meaningful financial analysis.",
+    "overall": 5.3
+  },
+  "word_count": 594,
+  "decision": "pending"
+}

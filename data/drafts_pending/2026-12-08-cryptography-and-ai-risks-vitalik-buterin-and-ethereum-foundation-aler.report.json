@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-08-cryptography-and-ai-risks-vitalik-buterin-and-ethereum-foundation-aler.md",
+  "title": "Cryptography and AI Risks: Vitalik Buterin and Ethereum Foundation Alert Crypto Sector",
+  "checks": {
+    "length": {
+      "ok": false,
+      "detail": "500 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "4 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "97% unique (most similar: 2026-11-20-tech-sell-off-deepens-as-white-house-threats-fail-to-halt-market-decli.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 7,
+    "usefulness": 5,
+    "readability": 6,
+    "neutrality": 8,
+    "verdict": "The article captures high-level industry concerns accurately without making false claims, but it relies heavily on vague, repetitive summaries rather than explaining the specific technical mechanics of the BN254 curve or AI's exact role in narrowing security margins.",
+    "overall": 6.5
+  },
+  "word_count": 500,
+  "decision": "pending"
+}

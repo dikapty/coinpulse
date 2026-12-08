@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-08-bitcoin-recovers-toward-48-000-after-quantum-computing-concerns-trigge.md",
+  "title": "Bitcoin Recovers Toward $48,000 After Quantum Computing Concerns Trigger Sell-Off",
+  "checks": {
+    "length": {
+      "ok": false,
+      "detail": "550 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "7 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "97% unique (most similar: 2026-09-30-bitcoin-slips-to-82-000-as-macro-economic-pressures-and-regulatory-cha.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 6,
+    "usefulness": 7,
+    "readability": 9,
+    "neutrality": 9,
+    "verdict": "The piece is well-structured and objective, but relying on a futuristic, hypothetical date (December 2026) while citing real links undermines its factual integrity.",
+    "overall": 7.8
+  },
+  "word_count": 550,
+  "decision": "pending"
+}
