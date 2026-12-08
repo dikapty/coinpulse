@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-08-bitcoin-falls-52-following-michael-saylor-s-500-million-revenue-claim.md",
+  "title": "Bitcoin Falls 52% Following Michael Saylor's $500 Million Revenue Claim",
+  "checks": {
+    "length": {
+      "ok": false,
+      "detail": "461 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "4 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "99% unique (most similar: 2026-11-11-bitcoin-rainbow-chart-projects-wide-valuation-range-for-december-2026.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 4,
+    "usefulness": 3,
+    "readability": 5,
+    "neutrality": 7,
+    "verdict": "The article misnames the company 'MicroStrategy' as 'Strategy', relies entirely on a single secondary blog source, repeats speculative correlations without providing actual dates or hard figures for context, and contains significant fluff.",
+    "overall": 4.8
+  },
+  "word_count": 461,
+  "decision": "pending"
+}

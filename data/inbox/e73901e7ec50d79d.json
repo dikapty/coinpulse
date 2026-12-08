@@ -1,0 +1,11 @@
+{
+  "id": "e73901e7ec50d79d",
+  "title": "Anthropic, OpenAI Found Flaw in Weaker Version of Elliptic Curve Cryptography: Report",
+  "summary": "The AI-discovered flaw does not require a quantum computer to exploit, though its severity and which curves it affects remain unclear.",
+  "source_name": "Decrypt",
+  "source_url": "https://decrypt.co/384794/anthropic-openai-found-flaw-in-weaker-version-of-elliptic-curve-cryptography-report",
+  "category": "crypto",
+  "published": "2026-12-08T10:12:57+00:00",
+  "collected_at": "2026-12-08T19:11:12.035586+00:00",
+  "batch": "20261208-191111"
+}

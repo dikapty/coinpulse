@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-08-bitcoin-downturn-triggers-30-billion-in-spot-etf-losses-amid-quantum-s.md",
+  "title": "Bitcoin Downturn Triggers $30 Billion in Spot ETF Losses Amid Quantum Security Debates",
+  "checks": {
+    "length": {
+      "ok": false,
+      "detail": "597 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "7 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "98% unique (most similar: 2026-10-31-binance-hackers-deploy-novel-laundering-tactics-as-stolen-crypto-funds.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 2,
+    "usefulness": 2,
+    "readability": 4,
+    "neutrality": 3,
+    "verdict": "The article relies on questionable sources, includes absurd crypto-shilling for a micro-cap altcoin under the guise of 'quantum panic,' cites bizarre non-expert feud sources, and projects a fabricated future date (December 2026).",
+    "overall": 2.8
+  },
+  "word_count": 597,
+  "decision": "pending"
+}
