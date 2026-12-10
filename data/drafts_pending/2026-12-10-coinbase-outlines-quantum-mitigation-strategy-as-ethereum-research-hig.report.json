@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-10-coinbase-outlines-quantum-mitigation-strategy-as-ethereum-research-hig.md",
+  "title": "Coinbase Outlines Quantum Mitigation Strategy as Ethereum Research Highlights Latency Vulnerabilities",
+  "checks": {
+    "length": {
+      "ok": false,
+      "detail": "597 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "4 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "98% unique (most similar: 2026-10-07-s-p-500-touches-record-highs-amid-macro-pressures-as-crypto-markets-fa.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 7.0,
+    "usefulness": 9.0,
+    "readability": 8.0,
+    "neutrality": 10.0,
+    "verdict": "A well-structured and objective synthesis of quantum security developments in crypto, though it relies heavily on forward-dated future timelines (2026/2027) without explicitly clarifying the current baseline date.",
+    "overall": 8.5
+  },
+  "word_count": 597,
+  "decision": "pending"
+}

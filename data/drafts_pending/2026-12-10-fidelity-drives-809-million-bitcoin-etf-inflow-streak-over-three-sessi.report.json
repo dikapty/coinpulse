@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-10-fidelity-drives-809-million-bitcoin-etf-inflow-streak-over-three-sessi.md",
+  "title": "Fidelity Drives $809 Million Bitcoin ETF Inflow Streak Over Three Sessions",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "774 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "8 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "98% unique (most similar: 2026-10-23-spot-bitcoin-etfs-saw-capital-outflows-in-7-of-8-market-crashes-dwf-la.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 3,
+    "usefulness": 2,
+    "readability": 4,
+    "neutrality": 9,
+    "verdict": "The article degrades severely after the first two sections, stitching together entirely unrelated news stories—such as Anthropic AI research, 401(k) private equity debates, and Cosmos token economics—under the guise of a cohesive Bitcoin ETF flow report.",
+    "overall": 4.5
+  },
+  "word_count": 774,
+  "decision": "pending"
+}

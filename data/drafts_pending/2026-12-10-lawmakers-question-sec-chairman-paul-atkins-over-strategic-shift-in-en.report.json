@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-10-lawmakers-question-sec-chairman-paul-atkins-over-strategic-shift-in-en.md",
+  "title": "Lawmakers Question SEC Chairman Paul Atkins Over Strategic Shift in Enforcement Strategy",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "700 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "2 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "99% unique (most similar: 2026-11-05-federal-judge-questions-cftc-authority-over-stock-perpetual-futures-ma.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 1,
+    "usefulness": 2,
+    "readability": 7,
+    "neutrality": 8,
+    "verdict": "The article fundamentally fails on factual integrity by hallucinating a future date (December 2026) and falsely attributing current SEC leadership to Paul Atkins (who was nominated in late 2024 but was not SEC Chair in December 2024/2026 under the cited reporting timeline).",
+    "overall": 4.5
+  },
+  "word_count": 700,
+  "decision": "pending"
+}
