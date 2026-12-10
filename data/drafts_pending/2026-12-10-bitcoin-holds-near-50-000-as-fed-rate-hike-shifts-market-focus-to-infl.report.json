@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-10-bitcoin-holds-near-50-000-as-fed-rate-hike-shifts-market-focus-to-infl.md",
+  "title": "Bitcoin Holds Near $50,000 as Fed Rate Hike Shifts Market Focus to Inflation Data",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "650 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "6 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "98% unique (most similar: 2026-11-22-bitcoin-falls-below-60-000-as-macro-pressures-and-liquidity-shift-to-f.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 1,
+    "usefulness": 4,
+    "readability": 8,
+    "neutrality": 9,
+    "verdict": "The article is well-written and maintains good neutrality, but it fails completely on factual accuracy due to severe hallucination of future dates and completely inaccurate macroeconomic metrics.",
+    "overall": 5.5
+  },
+  "word_count": 650,
+  "decision": "pending"
+}

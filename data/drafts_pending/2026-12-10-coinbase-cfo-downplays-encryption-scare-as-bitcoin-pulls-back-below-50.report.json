@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-10-coinbase-cfo-downplays-encryption-scare-as-bitcoin-pulls-back-below-50.md",
+  "title": "Coinbase CFO Downplays Encryption Scare as Bitcoin Pulls Back Below $50,000",
+  "checks": {
+    "length": {
+      "ok": false,
+      "detail": "373 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "6 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "94% unique (most similar: 2026-11-20-tech-sell-off-deepens-as-white-house-threats-fail-to-halt-market-decli.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 7,
+    "usefulness": 6,
+    "readability": 5,
+    "neutrality": 8,
+    "verdict": "The piece accurately cites source links, but it suffers from heavy repetition, vague structural fluff, and bizarre inline disclaimers.",
+    "overall": 6.5
+  },
+  "word_count": 373,
+  "decision": "pending"
+}

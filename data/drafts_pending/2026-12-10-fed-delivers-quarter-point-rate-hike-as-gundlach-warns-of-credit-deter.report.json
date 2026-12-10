@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-10-fed-delivers-quarter-point-rate-hike-as-gundlach-warns-of-credit-deter.md",
+  "title": "Fed Delivers Quarter-Point Rate Hike as Gundlach Warns of Credit Deterioration",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "604 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "6 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "98% unique (most similar: 2026-11-12-federal-reserve-confronts-persistent-inflation-amid-shifting-bond-mark.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 2,
+    "usefulness": 4,
+    "readability": 8,
+    "neutrality": 8,
+    "verdict": "While well-written and neutral in tone, the article fails on basic fact-checking by setting the story in the future (December 2026) and inventing a non-existent Federal Reserve Chair named 'Warsh'.",
+    "overall": 5.5
+  },
+  "word_count": 604,
+  "decision": "pending"
+}
