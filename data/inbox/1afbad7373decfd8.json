@@ -1,0 +1,11 @@
+{
+  "id": "1afbad7373decfd8",
+  "title": "Bitcoin developer issues ‘urgent security warning’ on older Ledger devices involving Taproot keys",
+  "summary": "Devices running versions earlier than Ledger OS 2.6.0 can 'compromise the Taproot private key under certain conditions,' Clarke said.",
+  "source_name": "The Block",
+  "source_url": "https://www.theblock.co/news/web3/2026-12-10-bitcoin-developer-security-warning-ledger-devices-454668",
+  "category": "crypto",
+  "published": "2026-12-11T03:06:42+00:00",
+  "collected_at": "2026-12-11T15:56:05.170828+00:00",
+  "batch": "20261211-155604"
+}

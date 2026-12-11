@@ -1,0 +1,11 @@
+{
+  "id": "5bd9fe3f9af5e3b0",
+  "title": "Ledger Confirms Taproot Flaw in Older Bitcoin App, Urges Users to Move Funds Today",
+  "summary": "Older versions of Ledger's Bitcoin app may expose keys of heavily used Taproot addresses, with Galaxy putting exposure at 1,211 BTC.",
+  "source_name": "Decrypt",
+  "source_url": "https://decrypt.co/384994/ledger-users-urged-to-move-taproot-bitcoin-after-researcher-flags-key-exposure-flaw",
+  "category": "crypto",
+  "published": "2026-12-11T10:01:56+00:00",
+  "collected_at": "2026-12-11T15:56:05.098098+00:00",
+  "batch": "20261211-155604"
+}
