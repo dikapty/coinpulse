@@ -113,13 +113,14 @@
     "2026-12-05-bitcoin-flash-crash-triggers-market-turmoil-as-btc-briefly-drops-towar",
     "2026-12-07-kraken-parent-payward-secures-conditional-occ-approval-for-national-tr",
     "2026-12-06-investors-face-dual-uncertainty-as-ai-growth-meets-federal-reserve-rat",
-    "2026-12-06-bitcoin-price-volatility-intensifies-as-market-prepares-for-critical-e"
+    "2026-12-06-bitcoin-price-volatility-intensifies-as-market-prepares-for-critical-e",
+    "2026-12-01-donald-trump-backed-usd1-price-recovery-masks-105-million-dolomite-liq"
   ],
   "daily": {
     "2026-12-08": 2,
     "2026-12-09": 2,
     "2026-12-10": 1,
-    "2026-12-11": 1
+    "2026-12-11": 2
   },
   "polls": [
     "2026-10-21T05:52:21.201480+00:00",
@@ -132,12 +133,11 @@
     "2026-12-10": true,
     "2026-12-11": true
   },
-  "last_post_ts": 1796963403.051193,
+  "last_post_ts": 1797026867.055374,
   "articles_today": {
-    "2026-12-06": 2,
-    "2026-12-07": 1,
     "2026-12-08": 1,
-    "2026-12-09": 1
+    "2026-12-09": 1,
+    "2026-12-11": 1
   },
   "last_digest_week": "2026-W43"
 }
