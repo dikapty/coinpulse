@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-12-nyse-and-nasdaq-outline-distinct-models-for-on-chain-equity-markets.md",
+  "title": "NYSE and Nasdaq Outline Distinct Models for On-Chain Equity Markets",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "824 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "2 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "99% unique (most similar: 2026-11-21-dbs-partners-with-jpmorgan-and-circle-to-enable-24-7-usdc-settlement.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 4,
+    "usefulness": 8,
+    "readability": 9,
+    "neutrality": 9,
+    "verdict": "The article is well-structured and provides clear conceptual analysis, but it relies on hypothetical 2026 data and non-functional source links, rendering its factual claims unverifiable.",
+    "overall": 7.5
+  },
+  "word_count": 824,
+  "decision": "publish"
+}

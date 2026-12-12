@@ -1,0 +1,11 @@
+{
+  "id": "269ef868e3652280",
+  "title": "Ledger Users Warned: Older Firmware May Expose Bitcoin Taproot Private Keys",
+  "summary": "Users should update Ledger firmware and its Bitcoin app before moving Taproot funds to a fresh address created on the Ledger device itself.",
+  "source_name": "CryptoPotato",
+  "source_url": "https://cryptopotato.com/ledger-users-warned-older-firmware-may-expose-bitcoin-taproot-private-keys/",
+  "category": "crypto",
+  "published": "2026-12-12T04:15:25+00:00",
+  "collected_at": "2026-12-12T09:58:29.944846+00:00",
+  "batch": "20261212-095829"
+}

@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-12-federal-reserve-officials-diverge-on-policy-outlook-as-inflation-conce.md",
+  "title": "Federal Reserve Officials Diverge on Policy Outlook as Inflation Concerns Persist",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "924 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "8 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "98% unique (most similar: 2026-11-18-federal-reserve-expresses-heightened-concern-over-inflation-persistenc.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 9,
+    "usefulness": 8,
+    "readability": 9,
+    "neutrality": 10,
+    "verdict": "A well-structured, professional report that effectively contrasts central bank hawkishness with market sentiment, though it relies on hypothetical 2026 data scenarios.",
+    "overall": 9.0
+  },
+  "word_count": 924,
+  "decision": "publish"
+}

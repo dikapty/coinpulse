@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-12-proposed-hold-act-could-reshape-bitcoin-etf-market-dynamics.md",
+  "title": "Proposed HOLD Act Could Reshape Bitcoin ETF Market Dynamics",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "950 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "12 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "99% unique (most similar: 2026-11-07-market-volatility-intensifies-analyzing-downside-risks-for-btc-eth-and.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 4,
+    "usefulness": 3,
+    "readability": 5,
+    "neutrality": 6,
+    "verdict": "The article suffers from poor cohesion, relying on forced analogies between unrelated topics like AI benchmarks and financial regulation to pad its length.",
+    "overall": 4.5
+  },
+  "word_count": 950,
+  "decision": "pending"
+}
