@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-13-structural-complexity-understanding-the-72-hour-valuation-cycle-of-the.md",
+  "title": "Structural Complexity: Understanding the 72-Hour Valuation Cycle of the New 3x Bitcoin ETF",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "869 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "4 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "99% unique (most similar: 2026-11-04-binance-experiences-5-billion-net-outflow-following-6-billion-security.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 9,
+    "usefulness": 8,
+    "readability": 8,
+    "neutrality": 9,
+    "verdict": "A technically sound and well-structured piece that effectively bridges complex ETF mechanics with broader market context while maintaining professional detachment.",
+    "overall": 8.5
+  },
+  "word_count": 869,
+  "decision": "publish"
+}

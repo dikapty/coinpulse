@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-13-regulatory-scrutiny-intensifies-across-asia-following-sk-hynix-leverag.md",
+  "title": "Regulatory Scrutiny Intensifies Across Asia Following SK Hynix Leveraged ETF Crash",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "854 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "2 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "99% unique (most similar: 2026-11-26-nvidia-volatility-exposes-key-structural-risks-in-single-stock-etfs.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 2,
+    "usefulness": 7,
+    "readability": 8,
+    "neutrality": 4,
+    "verdict": "The article is a well-structured piece of financial fiction that mixes plausible market analysis with entirely fabricated events, dates, and geopolitical data points.",
+    "overall": 5.3
+  },
+  "word_count": 854,
+  "decision": "pending"
+}

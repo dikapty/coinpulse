@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-13-bill-gates-assertions-regarding-ai-and-bitcoin-security-spark-industry.md",
+  "title": "Bill Gates’ Assertions Regarding AI and Bitcoin Security Spark Industry Discussion",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "856 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "6 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "99% unique (most similar: 2026-11-24-xrp-faces-record-monthly-decline-as-cryptocurrency-market-volatility-i.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 8,
+    "usefulness": 7,
+    "readability": 9,
+    "neutrality": 9,
+    "verdict": "The article is well-structured and maintains a professional tone, though it relies heavily on external speculation and secondary sourcing regarding technical cryptographic claims.",
+    "overall": 8.3
+  },
+  "word_count": 856,
+  "decision": "publish"
+}

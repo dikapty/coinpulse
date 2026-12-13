@@ -1,0 +1,11 @@
+{
+  "id": "a29f57e15a9a2d0c",
+  "title": "Two Bitcoin Lightning updates fix flaws that could put pending payments at risk of theft",
+  "summary": "Eclair operators can upgrade with channels open, while apps and services that embed affected LDK code need to ship the patched library. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+  "source_name": "CryptoSlate",
+  "source_url": "https://cryptoslate.com/two-bitcoin-lightning-updates-fix-flaws-that-could-put-pending-payments-at-risk-of-theft/",
+  "category": "crypto",
+  "published": "2026-12-12T14:30:29+00:00",
+  "collected_at": "2026-12-13T04:58:05.966579+00:00",
+  "batch": "20261213-045805"
+}
