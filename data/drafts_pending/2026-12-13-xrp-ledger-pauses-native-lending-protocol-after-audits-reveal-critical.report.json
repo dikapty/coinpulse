@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-13-xrp-ledger-pauses-native-lending-protocol-after-audits-reveal-critical.md",
+  "title": "XRP Ledger Pauses Native Lending Protocol After Audits Reveal Critical Software Flaws",
+  "checks": {
+    "length": {
+      "ok": false,
+      "detail": "533 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "2 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "97% unique (most similar: 2026-11-05-house-democrats-draft-new-crypto-bill-expanding-sec-control-following-.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 6,
+    "usefulness": 8,
+    "readability": 9,
+    "neutrality": 10,
+    "verdict": "The article is well-written and completely neutral, but it severely fails basic fact-checking by repeatedly citing a specific date in the year 2026 for a real-world news event that occurred in late 2024.",
+    "overall": 8.3
+  },
+  "word_count": 533,
+  "decision": "pending"
+}

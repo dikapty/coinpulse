@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-13-opaque-exchange-finances-under-scrutiny-as-dec-3-4-liquidations-top-7-.md",
+  "title": "Opaque Exchange Finances Under Scrutiny as Dec. 3-4 Liquidations Top $7 Billion",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "882 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "1 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "99% unique (most similar: 2026-10-09-bitcoin-drops-toward-80-000-as-liquidations-top-1-billion-following-bu.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 4,
+    "usefulness": 7,
+    "readability": 8,
+    "neutrality": 9,
+    "verdict": "While well-structured and neutral, the article relies heavily on hallucinated future dates (December 2026) and accurate historical pricing data, severely damaging its factual integrity.",
+    "overall": 7.0
+  },
+  "word_count": 882,
+  "decision": "publish"
+}

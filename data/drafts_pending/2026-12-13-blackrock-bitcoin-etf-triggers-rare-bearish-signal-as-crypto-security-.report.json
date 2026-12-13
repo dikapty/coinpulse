@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-13-blackrock-bitcoin-etf-triggers-rare-bearish-signal-as-crypto-security-.md",
+  "title": "BlackRock Bitcoin ETF Triggers Rare Bearish Signal as Crypto Security Concerns Mount",
+  "checks": {
+    "length": {
+      "ok": false,
+      "detail": "505 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "5 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "98% unique (most similar: 2026-11-06-530-million-drained-from-bitcoin-and-ethereum-etfs-following-wall-stre.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 4,
+    "usefulness": 3,
+    "readability": 6,
+    "neutrality": 5,
+    "verdict": "The article relies on a fabricated future date, fails to name the actual technical signal it centers around, and unhelpfully pivots into an unrelated discussion on quantum computing.",
+    "overall": 4.5
+  },
+  "word_count": 505,
+  "decision": "pending"
+}
