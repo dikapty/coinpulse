@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-14-nearly-1-million-addresses-hold-at-least-1-btc-amid-extreme-market-sig.md",
+  "title": "Nearly 1 Million Addresses Hold At Least 1 BTC Amid Extreme Market Signals",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "745 words (min 600)"
+    },
+    "sources": {
+      "ok": false,
+      "detail": "0 links, sources section: False"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "99% unique (most similar: 2026-11-05-bitcoin-holds-near-80-000-following-democratic-congressional-sweep.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 6,
+    "usefulness": 7,
+    "readability": 8,
+    "neutrality": 5,
+    "verdict": "The article effectively contextualizes market data but relies on speculative technical tools ('Rainbow Chart') and creates an unnecessary sense of urgency around anecdotal wallet activity.",
+    "overall": 6.5
+  },
+  "word_count": 745,
+  "decision": "pending"
+}

@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-14-markets-face-uncertainty-as-federal-reserve-signals-hawkish-stance.md",
+  "title": "Markets Face Uncertainty as Federal Reserve Signals Hawkish Stance",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "805 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "4 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "98% unique (most similar: 2026-11-10-federal-reserve-policy-shift-rising-inflation-expectations-fuel-specul.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 9,
+    "usefulness": 8,
+    "readability": 9,
+    "neutrality": 9,
+    "verdict": "A well-structured and objective summary that effectively contextualizes current market movements, though it relies on secondary reporting rather than primary data.",
+    "overall": 8.8
+  },
+  "word_count": 805,
+  "decision": "publish"
+}

@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-14-trump-media-divests-20-million-in-bitcoin-amid-broader-market-volatili.md",
+  "title": "Trump Media Divests $20 Million in Bitcoin Amid Broader Market Volatility",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "808 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "8 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "98% unique (most similar: 2026-11-10-fed-governor-waller-signals-likely-december-rate-hike-weighs-potential.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 9,
+    "usefulness": 8,
+    "readability": 9,
+    "neutrality": 9,
+    "verdict": "A well-structured, professional report that effectively synthesizes corporate action with macroeconomic context, though it relies heavily on external summaries rather than primary regulatory filings.",
+    "overall": 8.8
+  },
+  "word_count": 808,
+  "decision": "publish"
+}
