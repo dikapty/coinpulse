@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-15-coalition-of-24-states-files-legal-challenge-against-cftc-prediction-m.md",
+  "title": "Coalition of 24 States Files Legal Challenge Against CFTC Prediction Market Rule",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "789 words (min 600)"
+    },
+    "sources": {
+      "ok": false,
+      "detail": "1 links, sources section: False"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "99% unique (most similar: 2026-10-06-house-democrat-introduces-bill-to-ban-candidates-from-trading-election.md)"
+    },
+    "forbidden": {
+      "ok": false,
+      "detail": "gambling"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 8,
+    "usefulness": 9,
+    "readability": 9,
+    "neutrality": 9,
+    "verdict": "A well-structured, objective summary that effectively contextualizes a complex jurisdictional dispute without resorting to sensationalism.",
+    "overall": 8.8
+  },
+  "word_count": 789,
+  "decision": "reject"
+}

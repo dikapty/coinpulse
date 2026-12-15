@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-15-bitcoin-security-faces-quantum-scrutiny-as-300-billion-in-supply-deeme.md",
+  "title": "Bitcoin Security Faces Quantum Scrutiny as $300 Billion in Supply Deemed Vulnerable",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "813 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "3 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "99% unique (most similar: 2026-11-04-bybit-ceo-ben-zhou-outlines-future-of-finance-driven-by-ai-and-tokeniz.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 4,
+    "usefulness": 5,
+    "readability": 7,
+    "neutrality": 3,
+    "verdict": "The article conflates significant systemic cryptographic analysis with anecdotal promotional content about specific traders and firms, undermining its journalistic integrity.",
+    "overall": 4.8
+  },
+  "word_count": 813,
+  "decision": "pending"
+}

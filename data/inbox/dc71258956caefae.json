@@ -1,0 +1,11 @@
+{
+  "id": "dc71258956caefae",
+  "title": "Ledger details randomness flaw affecting some Bitcoin Taproot users and multiple wallet apps in postmortem",
+  "summary": "Ledger detailed the randomness flaw affecting certain crypto wallet apps that could allow attackers to recover private keys.",
+  "source_name": "The Block",
+  "source_url": "https://www.theblock.co/news/business/2026-12-15-ledger-details-randomness-flaw-affecting-some-bitcoin-taproot-users-and-multiple-wallet-apps-in-postmortem-455465",
+  "category": "crypto",
+  "published": "2026-12-15T13:59:32+00:00",
+  "collected_at": "2026-12-15T14:29:36.983204+00:00",
+  "batch": "20261215-142936"
+}

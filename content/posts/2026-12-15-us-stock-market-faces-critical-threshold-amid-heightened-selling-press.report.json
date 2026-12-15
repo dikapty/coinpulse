@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-15-us-stock-market-faces-critical-threshold-amid-heightened-selling-press.md",
+  "title": "US Stock Market Faces Critical Threshold Amid Heightened Selling Pressure",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "902 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "4 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "98% unique (most similar: 2026-11-18-federal-reserve-expresses-heightened-concern-over-inflation-persistenc.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 10,
+    "usefulness": 8,
+    "readability": 9,
+    "neutrality": 9,
+    "verdict": "The article is a well-structured, factually transparent, and objective synthesis of current market conditions, though it relies heavily on secondary-source summary rather than primary analysis.",
+    "overall": 9.0
+  },
+  "word_count": 902,
+  "decision": "publish"
+}

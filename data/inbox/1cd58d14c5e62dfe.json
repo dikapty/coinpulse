@@ -1,0 +1,11 @@
+{
+  "id": "1cd58d14c5e62dfe",
+  "title": "Ledger Traces Bitcoin Taproot Flaw to Random-Number Bug in Its Operating System",
+  "summary": "Bitcoin Magazine Ledger Traces Bitcoin Taproot Flaw to Random-Number Bug in Its Operating System Ledger published a technical report on the flaw that exposed Bitcoin Taproot keys, tracing it to a random-number function in Ledger OS, and said it is working with investigators to track and freeze affected funds. This post Ledger Traces Bitcoin Taproot Flaw to Random-Number Bug in Its Operating System first appeared on Bitcoin Magazine and is written by Micah Zimmerman .",
+  "source_name": "Bitcoin Magazine",
+  "source_url": "https://bitcoinmagazine.com/news/ledger-traces-bitcoin-taproot-flaw",
+  "category": "crypto",
+  "published": "2026-12-15T14:05:00+00:00",
+  "collected_at": "2026-12-15T14:29:37.408523+00:00",
+  "batch": "20261215-142936"
+}
