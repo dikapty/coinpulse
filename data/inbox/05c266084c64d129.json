@@ -1,0 +1,11 @@
+{
+  "id": "05c266084c64d129",
+  "title": "Ledger Traces Bitcoin Taproot Key Flaw to Randomness Bug, Affecting Eight Apps",
+  "summary": "The hardware wallet maker said a bias in how its OS generated random numbers could let attackers recover private keys from public signatures.",
+  "source_name": "Decrypt",
+  "source_url": "https://decrypt.co/385155/ledger-traces-bitcoin-taproot-key-flaw-to-randomness-bug-affecting-eight-apps",
+  "category": "crypto",
+  "published": "2026-12-15T15:54:09+00:00",
+  "collected_at": "2026-12-16T08:51:38.547256+00:00",
+  "batch": "20261216-085138"
+}

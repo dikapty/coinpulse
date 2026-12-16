@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-16-new-york-fed-president-williams-signals-further-interest-rate-hikes-ci.md",
+  "title": "New York Fed President Williams Signals Further Interest Rate Hikes, Citing AI Industry Impact",
+  "checks": {
+    "length": {
+      "ok": false,
+      "detail": "513 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "4 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "98% unique (most similar: 2026-10-07-s-p-500-touches-record-highs-amid-macro-pressures-as-crypto-markets-fa.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 1,
+    "usefulness": 2,
+    "readability": 4,
+    "neutrality": 9,
+    "verdict": "The article is completely fabricated around a non-existent future event in December 2026, offering vague macro-fluff while failing to provide any concrete numbers, quotes, or actionable context.",
+    "overall": 4.0
+  },
+  "word_count": 513,
+  "decision": "pending"
+}

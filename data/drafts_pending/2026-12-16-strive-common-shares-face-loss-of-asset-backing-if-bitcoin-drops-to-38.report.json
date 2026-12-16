@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-16-strive-common-shares-face-loss-of-asset-backing-if-bitcoin-drops-to-38.md",
+  "title": "Strive Common Shares Face Loss of Asset Backing if Bitcoin Drops to $38,000",
+  "checks": {
+    "length": {
+      "ok": false,
+      "detail": "527 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "4 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "97% unique (most similar: 2026-11-27-bit-digital-faces-treasury-strain-after-borrowing-ethereum-assets-for-.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 6,
+    "usefulness": 7,
+    "readability": 8,
+    "neutrality": 9,
+    "verdict": "While neutral and well-structured, the article relies heavily on a single second-hand source and relies on hypothetical future dates (December 2026), undermining its factual accuracy.",
+    "overall": 7.5
+  },
+  "word_count": 527,
+  "decision": "pending"
+}

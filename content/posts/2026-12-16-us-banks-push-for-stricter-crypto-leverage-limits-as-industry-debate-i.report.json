@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-16-us-banks-push-for-stricter-crypto-leverage-limits-as-industry-debate-i.md",
+  "title": "US Banks Push for Stricter Crypto Leverage Limits as Industry Debate Intensifies",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "694 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "4 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "98% unique (most similar: 2026-11-22-bitcoin-falls-below-60-000-as-macro-pressures-and-liquidity-shift-to-f.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 6,
+    "usefulness": 8,
+    "readability": 9,
+    "neutrality": 9,
+    "verdict": "The article is well-structured, objective, and clearly explains the systemic implications of the regulatory push, but it relies heavily on a single secondary source and includes an unverified futuristic dateline (December 15, 2026).",
+    "overall": 8.0
+  },
+  "word_count": 694,
+  "decision": "publish"
+}
