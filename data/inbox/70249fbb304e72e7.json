@@ -1,0 +1,11 @@
+{
+  "id": "70249fbb304e72e7",
+  "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
+  "summary": "A Tsinghua researcher says GPT-6.3 Astra found a new way to attack the mathematics behind Bitcoin's signatures without quantum computers. The method is still slower than existing attacks on Bitcoin.",
+  "source_name": "Decrypt",
+  "source_url": "https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography",
+  "category": "crypto",
+  "published": "2026-12-16T20:36:03+00:00",
+  "collected_at": "2026-12-16T21:27:06.220119+00:00",
+  "batch": "20261216-212705"
+}

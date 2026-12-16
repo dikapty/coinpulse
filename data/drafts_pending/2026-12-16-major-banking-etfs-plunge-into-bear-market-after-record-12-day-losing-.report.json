@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-16-major-banking-etfs-plunge-into-bear-market-after-record-12-day-losing-.md",
+  "title": "Major Banking ETFs Plunge Into Bear Market After Record 12-Day Losing Streak",
+  "checks": {
+    "length": {
+      "ok": false,
+      "detail": "461 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "4 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "97% unique (most similar: 2026-12-13-bill-gates-assertions-regarding-ai-and-bitcoin-security-spark-industry.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 2,
+    "usefulness": 4,
+    "readability": 8,
+    "neutrality": 6,
+    "verdict": "The article severely fails basic fact-checking by hallucinating a future date (December 2026), failing to name the specific banking ETFs in question, and amplifying perennial doom-mongering from Robert Kiyosaki.",
+    "overall": 5.0
+  },
+  "word_count": 461,
+  "decision": "pending"
+}
