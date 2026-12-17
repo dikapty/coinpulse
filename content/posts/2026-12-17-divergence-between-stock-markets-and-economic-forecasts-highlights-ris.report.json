@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-17-divergence-between-stock-markets-and-economic-forecasts-highlights-ris.md",
+  "title": "Divergence Between Stock Markets and Economic Forecasts Highlights Rising Recession Concerns",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "800 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "2 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "99% unique (most similar: 2026-10-11-bitcoin-price-declines-amid-heightened-geopolitical-tensions-and-oil-m.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 8,
+    "usefulness": 9,
+    "readability": 9,
+    "neutrality": 9,
+    "verdict": "The article provides a cogent, professional analysis of market divergence, though its reliance on a vague reference to a 'founder of a $21 billion hedge-fund' prevents a perfect score on fact-traceability.",
+    "overall": 8.8
+  },
+  "word_count": 800,
+  "decision": "publish"
+}

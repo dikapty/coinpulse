@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-17-initia-blockchain-halts-operations-following-third-security-breach-in-.md",
+  "title": "Initia Blockchain Halts Operations Following Third Security Breach in Two Months",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "779 words (min 600)"
+    },
+    "sources": {
+      "ok": false,
+      "detail": "0 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "99% unique (most similar: 2026-10-29-mexc-reports-substantial-growth-in-tokenized-asset-trading-amid-ai-inf.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 8,
+    "usefulness": 9,
+    "readability": 9,
+    "neutrality": 9,
+    "verdict": "The article provides a professional, well-contextualized analysis of a security event, though it relies on a singular, self-referential source for its specific incident data.",
+    "overall": 8.8
+  },
+  "word_count": 779,
+  "decision": "pending"
+}

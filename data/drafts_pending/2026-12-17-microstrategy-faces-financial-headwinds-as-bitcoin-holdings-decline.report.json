@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-17-microstrategy-faces-financial-headwinds-as-bitcoin-holdings-decline.md",
+  "title": "MicroStrategy Faces Financial Headwinds as Bitcoin Holdings Decline",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "743 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "3 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "99% unique (most similar: 2026-10-17-td-cowen-raises-strive-price-target-by-27-amid-bitcoin-acquisition-str.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 4,
+    "usefulness": 5,
+    "readability": 8,
+    "neutrality": 6,
+    "verdict": "While the article maintains a professional tone, it relies on questionable, speculative sources and conflates unrelated market data, undermining its credibility as a serious financial analysis.",
+    "overall": 5.8
+  },
+  "word_count": 743,
+  "decision": "pending"
+}
