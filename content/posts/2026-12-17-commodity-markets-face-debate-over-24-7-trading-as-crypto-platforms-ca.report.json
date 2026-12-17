@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-17-commodity-markets-face-debate-over-24-7-trading-as-crypto-platforms-ca.md",
+  "title": "Commodity Markets Face Debate Over 24/7 Trading as Crypto Platforms Capture Volume",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "813 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "4 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "97% unique (most similar: 2026-11-08-hyperliquid-policy-center-ceo-predicts-industry-wide-shift-to-public-b.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 9,
+    "usefulness": 8,
+    "readability": 9,
+    "neutrality": 9,
+    "verdict": "The article provides a coherent, well-sourced analysis of market shifts, though it suffers slightly from a disjointed transition between commodity trading and unrelated digital asset developments.",
+    "overall": 8.8
+  },
+  "word_count": 813,
+  "decision": "publish"
+}

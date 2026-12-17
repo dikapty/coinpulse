@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-17-coinbase-supports-new-cftc-proposal-to-standardize-leveraged-crypto-tr.md",
+  "title": "Coinbase Supports New CFTC Proposal to Standardize Leveraged Crypto Trading Protections",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "789 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "2 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "99% unique (most similar: 2026-10-29-mexc-reports-substantial-growth-in-tokenized-asset-trading-amid-ai-inf.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 9,
+    "usefulness": 9,
+    "readability": 8,
+    "neutrality": 9,
+    "verdict": "The article provides a professional, well-sourced summary of complex regulatory shifts without succumbing to industry hype or speculative bias.",
+    "overall": 8.8
+  },
+  "word_count": 789,
+  "decision": "publish"
+}
