@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-18-bitcoin-developers-pivot-strategy-on-waystone-quantum-upgrade-after-co.md",
+  "title": "Bitcoin Developers Pivot Strategy on ‘Waystone’ Quantum Upgrade After Community Feedback",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "864 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "4 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "99% unique (most similar: 2026-11-07-market-volatility-intensifies-analyzing-downside-risks-for-btc-eth-and.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 9,
+    "usefulness": 8,
+    "readability": 9,
+    "neutrality": 8,
+    "verdict": "A well-structured and professionally balanced report that effectively contextualizes technical protocol changes within the broader market landscape.",
+    "overall": 8.5
+  },
+  "word_count": 864,
+  "decision": "publish"
+}

@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-18-solana-s-proposed-inflation-overhaul-seeks-to-balance-staking-yields-a.md",
+  "title": "Solana’s Proposed Inflation Overhaul Seeks to Balance Staking Yields and Token Dilution",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "754 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "1 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "99% unique (most similar: 2026-11-17-vulnerability-found-in-crypto-transaction-signing-processes-targets-le.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 9,
+    "usefulness": 8,
+    "readability": 9,
+    "neutrality": 9,
+    "verdict": "A well-structured, professional report that effectively explains complex tokenomic shifts without resorting to market hype or speculative jargon.",
+    "overall": 8.8
+  },
+  "word_count": 754,
+  "decision": "publish"
+}

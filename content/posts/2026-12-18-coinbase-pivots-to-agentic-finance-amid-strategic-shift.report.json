@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-18-coinbase-pivots-to-agentic-finance-amid-strategic-shift.md",
+  "title": "Coinbase Pivots to 'Agentic Finance' Amid Strategic Shift",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "898 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "4 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "98% unique (most similar: 2026-12-17-coinbase-supports-new-cftc-proposal-to-standardize-leveraged-crypto-tr.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 8,
+    "usefulness": 9,
+    "readability": 8,
+    "neutrality": 7,
+    "verdict": "The article provides a competent analysis of corporate strategy and regulatory headwinds, though it relies on speculative market sentiment and a questionable citation of AI models as expert commentary.",
+    "overall": 8.0
+  },
+  "word_count": 898,
+  "decision": "publish"
+}
