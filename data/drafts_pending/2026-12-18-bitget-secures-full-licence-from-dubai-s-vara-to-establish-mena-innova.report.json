@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-18-bitget-secures-full-licence-from-dubai-s-vara-to-establish-mena-innova.md",
+  "title": "Bitget Secures Full Licence from Dubai's VARA to Establish MENA Innovation Hub",
+  "checks": {
+    "length": {
+      "ok": false,
+      "detail": "562 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "5 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "99% unique (most similar: 2026-09-28-bitget-resumes-bitcoin-withdrawals-following-388-million-security-brea.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 4,
+    "usefulness": 5,
+    "readability": 6,
+    "neutrality": 9,
+    "verdict": "The article uses neutral tone and explains regulatory context well, but it fails severely on basic factual integrity by citing a hallucinated future date (December 18, 2026) and repeating corporate PR fluff.",
+    "overall": 6.0
+  },
+  "word_count": 562,
+  "decision": "pending"
+}

@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-18-bitcoin-core-developers-revise-quantum-resistant-upgrade-scheme-follow.md",
+  "title": "Bitcoin Core Developers Revise Quantum-Resistant Upgrade Scheme Following Community Feedback",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "692 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "2 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "98% unique (most similar: 2026-11-22-solana-quantum-resistant-testnet-suffers-90-throughput-drop-iosco-data.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 7,
+    "usefulness": 8,
+    "readability": 9,
+    "neutrality": 10,
+    "verdict": "A well-written, neutral, and informative piece of technical analysis, though it slightly misinterprets a cryptographic proposal as an actual consensus upgrade.",
+    "overall": 8.5
+  },
+  "word_count": 692,
+  "decision": "publish"
+}

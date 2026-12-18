@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-18-bitcoin-investors-endure-deepest-monthly-losses-since-ftx-collapse-as-.md",
+  "title": "Bitcoin Investors Endure Deepest Monthly Losses Since FTX Collapse as Realized Capitulation Escalates",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "965 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "9 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "98% unique (most similar: 2026-11-08-riot-platforms-signs-28-billion-ai-data-center-lease-with-anthropic-fo.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 1,
+    "usefulness": 2,
+    "readability": 4,
+    "neutrality": 8,
+    "verdict": "The article invents a fictional 2026 timeline with fabricated macroeconomic data (e.g., Japanese interest rates at 1.5%), features repetitive text, and includes a completely irrelevant section on Solana quantum security.",
+    "overall": 3.8
+  },
+  "word_count": 965,
+  "decision": "pending"
+}
