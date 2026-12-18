@@ -120,13 +120,14 @@
     "2026-12-17-commodity-markets-face-debate-over-24-7-trading-as-crypto-platforms-ca",
     "2026-12-17-divergence-between-stock-markets-and-economic-forecasts-highlights-ris",
     "2026-12-17-coinbase-supports-new-cftc-proposal-to-standardize-leveraged-crypto-tr",
-    "2026-12-18-solana-s-proposed-inflation-overhaul-seeks-to-balance-staking-yields-a"
+    "2026-12-18-solana-s-proposed-inflation-overhaul-seeks-to-balance-staking-yields-a",
+    "2026-12-18-coinbase-pivots-to-agentic-finance-amid-strategic-shift"
   ],
   "daily": {
     "2026-12-15": 1,
     "2026-12-16": 2,
     "2026-12-17": 4,
-    "2026-12-18": 2
+    "2026-12-18": 3
   },
   "polls": [
     "2026-10-21T05:52:21.201480+00:00",
@@ -139,11 +140,11 @@
     "2026-12-17": true,
     "2026-12-18": true
   },
-  "last_post_ts": 1797612627.324419,
+  "last_post_ts": 1797628471.534897,
   "articles_today": {
     "2026-12-16": 1,
     "2026-12-17": 3,
-    "2026-12-18": 1
+    "2026-12-18": 2
   },
   "last_digest_week": "2026-W43"
 }
