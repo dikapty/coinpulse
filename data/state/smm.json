@@ -119,13 +119,14 @@
     "2026-12-16-us-banks-push-for-stricter-crypto-leverage-limits-as-industry-debate-i",
     "2026-12-17-commodity-markets-face-debate-over-24-7-trading-as-crypto-platforms-ca",
     "2026-12-17-divergence-between-stock-markets-and-economic-forecasts-highlights-ris",
-    "2026-12-17-coinbase-supports-new-cftc-proposal-to-standardize-leveraged-crypto-tr"
+    "2026-12-17-coinbase-supports-new-cftc-proposal-to-standardize-leveraged-crypto-tr",
+    "2026-12-18-solana-s-proposed-inflation-overhaul-seeks-to-balance-staking-yields-a"
   ],
   "daily": {
     "2026-12-15": 1,
     "2026-12-16": 2,
     "2026-12-17": 4,
-    "2026-12-18": 1
+    "2026-12-18": 2
   },
   "polls": [
     "2026-10-21T05:52:21.201480+00:00",
@@ -138,10 +139,11 @@
     "2026-12-17": true,
     "2026-12-18": true
   },
-  "last_post_ts": 1797582534.54872,
+  "last_post_ts": 1797612627.324419,
   "articles_today": {
     "2026-12-16": 1,
-    "2026-12-17": 3
+    "2026-12-17": 3,
+    "2026-12-18": 1
   },
   "last_digest_week": "2026-W43"
 }
