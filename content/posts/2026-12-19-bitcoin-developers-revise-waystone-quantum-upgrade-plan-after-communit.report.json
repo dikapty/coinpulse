@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-19-bitcoin-developers-revise-waystone-quantum-upgrade-plan-after-communit.md",
+  "title": "Bitcoin Developers Revise 'Waystone' Quantum Upgrade Plan After Community Pushback",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "728 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "6 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "98% unique (most similar: 2026-10-27-ripple-secures-final-occ-approval-to-establish-national-trust-bank-for.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 9,
+    "usefulness": 8,
+    "readability": 9,
+    "neutrality": 9,
+    "verdict": "A well-structured, professional report that provides necessary context on a technical upgrade while maintaining objective distance.",
+    "overall": 8.8
+  },
+  "word_count": 728,
+  "decision": "publish"
+}

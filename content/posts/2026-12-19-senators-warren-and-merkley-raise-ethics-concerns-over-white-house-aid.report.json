@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-19-senators-warren-and-merkley-raise-ethics-concerns-over-white-house-aid.md",
+  "title": "Senators Warren and Merkley Raise Ethics Concerns Over White House Aide’s Prediction Market Activity",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "736 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "8 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "96% unique (most similar: 2026-11-08-hyperliquid-policy-center-ceo-predicts-industry-wide-shift-to-public-b.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 8,
+    "usefulness": 7,
+    "readability": 9,
+    "neutrality": 6,
+    "verdict": "The article is well-structured and objective regarding the primary news, but it unnecessarily injects speculative retail price targets and unrelated industry news that dilutes the core report's focus.",
+    "overall": 7.5
+  },
+  "word_count": 736,
+  "decision": "publish"
+}

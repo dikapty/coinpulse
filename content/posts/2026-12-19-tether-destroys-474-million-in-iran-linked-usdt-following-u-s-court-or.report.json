@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-19-tether-destroys-474-million-in-iran-linked-usdt-following-u-s-court-or.md",
+  "title": "Tether Destroys $474 Million in Iran-Linked USDT Following U.S. Court Order",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "605 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "2 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "99% unique (most similar: 2026-10-26-canada-proposes-direct-stablecoin-redemptions-for-small-holders-with-1.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 7,
+    "usefulness": 8,
+    "readability": 9,
+    "neutrality": 9,
+    "verdict": "A well-structured and objective report, though it relies on secondary reporting and speculative chain-analysis interpretations that require further official verification.",
+    "overall": 8.3
+  },
+  "word_count": 605,
+  "decision": "publish"
+}
