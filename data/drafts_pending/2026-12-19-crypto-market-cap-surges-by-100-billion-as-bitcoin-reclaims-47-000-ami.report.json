@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-19-crypto-market-cap-surges-by-100-billion-as-bitcoin-reclaims-47-000-ami.md",
+  "title": "Crypto Market Cap Surges by $100 Billion as Bitcoin Reclaims $47,000 Amid Dollar Strength",
+  "checks": {
+    "length": {
+      "ok": false,
+      "detail": "561 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "6 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "98% unique (most similar: 2026-11-03-bitcoin-drops-alongside-treasury-yields-as-80-000-recovery-attempt-fai.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 3,
+    "usefulness": 5,
+    "readability": 6,
+    "neutrality": 8,
+    "verdict": "The article severely fails basic fact-checking by inventing a date in the future (December 19, 2026) and suffers from repetitive structuring despite maintaining a mostly neutral tone.",
+    "overall": 5.5
+  },
+  "word_count": 561,
+  "decision": "pending"
+}

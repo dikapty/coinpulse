@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-19-quantum-computing-threatens-bitcoin-infrastructure-custodians-and-cros.md",
+  "title": "Quantum Computing Threatens Bitcoin Infrastructure, Custodians, and Cross-Chain Bridges",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "628 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "3 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "95% unique (most similar: 2026-12-19-bitcoin-developers-revise-waystone-quantum-upgrade-plan-after-communit.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 4,
+    "usefulness": 7,
+    "readability": 9,
+    "neutrality": 10,
+    "verdict": "While well-written, neutral, and informative, the article severely undermines its factual integrity by relying on a fabricated future date (November 22, 2026) for its main source.",
+    "overall": 7.5
+  },
+  "word_count": 628,
+  "decision": "publish"
+}

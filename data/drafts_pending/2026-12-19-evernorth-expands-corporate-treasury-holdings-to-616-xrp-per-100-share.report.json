@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-19-evernorth-expands-corporate-treasury-holdings-to-616-xrp-per-100-share.md",
+  "title": "Evernorth Expands Corporate Treasury Holdings to 616 XRP Per 100 Shares Following Public Merger",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "827 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "6 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "98% unique (most similar: 2026-11-27-bit-digital-faces-treasury-strain-after-borrowing-ethereum-assets-for-.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 4,
+    "usefulness": 6,
+    "readability": 6,
+    "neutrality": 8,
+    "verdict": "The piece provides useful context on corporate treasury mechanics, but it fails heavily on facts by inventing futuristic dates (October–December 2026) and repeating basic concepts across multiple overly wordy sections.",
+    "overall": 6.0
+  },
+  "word_count": 827,
+  "decision": "pending"
+}
