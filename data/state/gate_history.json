@@ -2170,5 +2170,23 @@
     "title": "Quantum Computing Threatens Bitcoin Infrastructure, Custodians, and Cross-Chain Bridges",
     "decision": "publish",
     "score": 7.5
+  },
+  {
+    "file": "2026-12-20-bitdeer-reports-record-320-7-million-q3-revenue-as-net-loss-widens-to-.md",
+    "title": "Bitdeer Reports Record $320.7 Million Q3 Revenue as Net Loss Widens to $125.5 Million",
+    "decision": "pending",
+    "score": 5.0
+  },
+  {
+    "file": "2026-12-20-congressional-scrutiny-hits-white-house-over-prediction-market-betting.md",
+    "title": "Congressional Scrutiny Hits White House Over Prediction Market Betting Allegations",
+    "decision": "pending",
+    "score": 6.8
+  },
+  {
+    "file": "2026-12-20-dubai-s-difc-implements-new-stablecoin-rules-rlusd-meets-reserve-test-.md",
+    "title": "Dubai’s DIFC Implements New Stablecoin Rules: RLUSD Meets Reserve Test While USDT September Audit Falls Short",
+    "decision": "pending",
+    "score": 6.5
   }
 ]

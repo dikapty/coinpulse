@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-20-bitdeer-reports-record-320-7-million-q3-revenue-as-net-loss-widens-to-.md",
+  "title": "Bitdeer Reports Record $320.7 Million Q3 Revenue as Net Loss Widens to $125.5 Million",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "681 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "5 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "98% unique (most similar: 2026-10-28-datavault-ai-stock-collapses-50-following-withdrawal-issues-with-150-m.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 1,
+    "usefulness": 4,
+    "readability": 6,
+    "neutrality": 9,
+    "verdict": "The piece reads professionally, but it cites fictitious future dates (November 2026), entirely failing basic factual credibility.",
+    "overall": 5.0
+  },
+  "word_count": 681,
+  "decision": "pending"
+}

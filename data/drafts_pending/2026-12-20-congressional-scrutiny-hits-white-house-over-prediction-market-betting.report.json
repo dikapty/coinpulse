@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-20-congressional-scrutiny-hits-white-house-over-prediction-market-betting.md",
+  "title": "Congressional Scrutiny Hits White House Over Prediction Market Betting Allegations",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "624 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "2 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "94% unique (most similar: 2026-12-19-senators-warren-and-merkley-raise-ethics-concerns-over-white-house-aid.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 4,
+    "usefulness": 7,
+    "readability": 7,
+    "neutrality": 9,
+    "verdict": "The article clearly explains the ethical context and market implications of political prediction markets, but it completely fails on factual integrity by hallucinating a date in late 2026.",
+    "overall": 6.8
+  },
+  "word_count": 624,
+  "decision": "pending"
+}

@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-20-dubai-s-difc-implements-new-stablecoin-rules-rlusd-meets-reserve-test-.md",
+  "title": "Dubai’s DIFC Implements New Stablecoin Rules: RLUSD Meets Reserve Test While USDT September Audit Falls Short",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "651 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "2 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "99% unique (most similar: 2026-11-11-bitcoin-core-developers-merge-three-new-bips-designed-to-lower-network.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 6,
+    "usefulness": 7,
+    "readability": 8,
+    "neutrality": 5,
+    "verdict": "The article provides a clear overview of regulatory shifts but relies heavily on a single source's interpretation of reserve compliance rather than official DIFC documentation, introducing a potential bias in its comparative analysis.",
+    "overall": 6.5
+  },
+  "word_count": 651,
+  "decision": "pending"
+}
