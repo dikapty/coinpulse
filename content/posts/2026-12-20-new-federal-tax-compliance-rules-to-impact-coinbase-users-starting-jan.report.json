@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-20-new-federal-tax-compliance-rules-to-impact-coinbase-users-starting-jan.md",
+  "title": "New Federal Tax Compliance Rules to Impact Coinbase Users Starting January 2027",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "802 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "4 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "99% unique (most similar: 2026-12-18-coinbase-pivots-to-agentic-finance-amid-strategic-shift.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 9,
+    "usefulness": 8,
+    "readability": 9,
+    "neutrality": 8,
+    "verdict": "The article is well-structured and context-rich, though it relies on speculative projections regarding regulatory impacts on user accounts.",
+    "overall": 8.5
+  },
+  "word_count": 802,
+  "decision": "publish"
+}

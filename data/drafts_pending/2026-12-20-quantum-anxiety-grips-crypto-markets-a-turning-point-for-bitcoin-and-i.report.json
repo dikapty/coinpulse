@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-20-quantum-anxiety-grips-crypto-markets-a-turning-point-for-bitcoin-and-i.md",
+  "title": "Quantum Anxiety Grips Crypto Markets: A Turning Point for Bitcoin and Institutional Sentiment",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "864 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "2 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "98% unique (most similar: 2026-12-06-bitcoin-price-volatility-intensifies-as-market-prepares-for-critical-e.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 4,
+    "usefulness": 6,
+    "readability": 7,
+    "neutrality": 4,
+    "verdict": "The article relies on alarmist framing and speculative psychological analysis that lacks rigorous evidence, blurring the line between market reporting and fear-mongering.",
+    "overall": 5.3
+  },
+  "word_count": 864,
+  "decision": "pending"
+}

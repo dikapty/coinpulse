@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-20-kraken-eyes-secondary-market-expansion-with-24-7-trading-for-private-s.md",
+  "title": "Kraken Eyes Secondary Market Expansion with 24/7 Trading for Private Stock Tokens",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "845 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "2 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "99% unique (most similar: 2026-12-17-coinbase-supports-new-cftc-proposal-to-standardize-leveraged-crypto-tr.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 8,
+    "usefulness": 7,
+    "readability": 8,
+    "neutrality": 9,
+    "verdict": "The article provides a competent and objective analysis of the mechanics and risks of the initiative, though it suffers from a jarring and irrelevant pivot to AI research in the second half.",
+    "overall": 8.0
+  },
+  "word_count": 845,
+  "decision": "publish"
+}
