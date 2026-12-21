@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-21-bitcoin-security-and-the-quantum-threat-assessing-the-risks-of-prematu.md",
+  "title": "Bitcoin Security and the Quantum Threat: Assessing the Risks of Premature Upgrades",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "767 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "1 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "99% unique (most similar: 2026-11-21-bitcoin-mining-profitability-under-pressure-as-mining-difficulty-faces.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 6,
+    "usefulness": 8,
+    "readability": 9,
+    "neutrality": 9,
+    "verdict": "The article provides a coherent and measured analysis of a complex technical trade-off, though it relies on a placeholder source and hypothetical future framing that undermines its factual reliability.",
+    "overall": 8.0
+  },
+  "word_count": 767,
+  "decision": "publish"
+}

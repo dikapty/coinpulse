@@ -1,0 +1,32 @@
+{
+  "file": "2026-12-21-strategy-balances-bitcoin-accumulation-with-substantial-strc-share-rep.md",
+  "title": "Strategy Balances Bitcoin Accumulation With Substantial STRC Share Repurchases",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "846 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "1 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "99% unique (most similar: 2026-10-11-bitcoin-price-declines-amid-heightened-geopolitical-tensions-and-oil-m.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "overall": 0.0,
+    "verdict": "scoring error: All LLM providers failed: MISSING_KEY: GROQ_API_KEY is empty (set it in .env or GitHub Secrets)"
+  },
+  "word_count": 846,
+  "decision": "pending"
+}
