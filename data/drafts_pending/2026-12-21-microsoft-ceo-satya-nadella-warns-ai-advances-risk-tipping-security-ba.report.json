@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-21-microsoft-ceo-satya-nadella-warns-ai-advances-risk-tipping-security-ba.md",
+  "title": "Microsoft CEO Satya Nadella Warns AI Advances Risk Tipping Security Balance Toward Hackers",
+  "checks": {
+    "length": {
+      "ok": false,
+      "detail": "522 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "2 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "94% unique (most similar: 2026-10-04-south-korea-considers-crypto-market-makers-after-yen-stablecoin-trades.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 8,
+    "usefulness": 9,
+    "readability": 9,
+    "neutrality": 10,
+    "verdict": "A well-structured and objective analysis that effectively articulates the economic implications of AI-driven cybersecurity asymmetry.",
+    "overall": 9.0
+  },
+  "word_count": 522,
+  "decision": "pending"
+}

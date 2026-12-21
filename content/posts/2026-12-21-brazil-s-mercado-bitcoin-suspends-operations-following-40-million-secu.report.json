@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-21-brazil-s-mercado-bitcoin-suspends-operations-following-40-million-secu.md",
+  "title": "Brazil’s Mercado Bitcoin Suspends Operations Following $40 Million Security Breach",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "821 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "3 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "99% unique (most similar: 2026-12-18-coinbase-pivots-to-agentic-finance-amid-strategic-shift.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 8,
+    "usefulness": 9,
+    "readability": 9,
+    "neutrality": 10,
+    "verdict": "A well-structured and professional piece of financial journalism that provides vital context and macro-level analysis without resorting to sensationalism.",
+    "overall": 9.0
+  },
+  "word_count": 821,
+  "decision": "publish"
+}

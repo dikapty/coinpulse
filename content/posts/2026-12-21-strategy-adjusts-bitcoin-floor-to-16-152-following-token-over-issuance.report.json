@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-21-strategy-adjusts-bitcoin-floor-to-16-152-following-token-over-issuance.md",
+  "title": "Strategy Adjusts Bitcoin Floor to $16,152 Following Token Over-Issuance Admission",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "841 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "6 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "97% unique (most similar: 2026-10-28-datavault-ai-stock-collapses-50-following-withdrawal-issues-with-150-m.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 9,
+    "usefulness": 8,
+    "readability": 9,
+    "neutrality": 9,
+    "verdict": "The article provides a disciplined, well-cited analysis of a specific corporate failure while successfully situating it within the broader context of the 2026 digital asset market.",
+    "overall": 8.8
+  },
+  "word_count": 841,
+  "decision": "publish"
+}
