@@ -125,13 +125,14 @@
     "2026-12-19-tether-destroys-474-million-in-iran-linked-usdt-following-u-s-court-or",
     "2026-12-19-senators-warren-and-merkley-raise-ethics-concerns-over-white-house-aid",
     "2026-12-20-new-federal-tax-compliance-rules-to-impact-coinbase-users-starting-jan",
-    "2026-12-20-kraken-eyes-secondary-market-expansion-with-24-7-trading-for-private-s"
+    "2026-12-20-kraken-eyes-secondary-market-expansion-with-24-7-trading-for-private-s",
+    "2026-12-21-strategy-adjusts-bitcoin-floor-to-16-152-following-token-over-issuance"
   ],
   "daily": {
     "2026-12-18": 3,
     "2026-12-19": 3,
     "2026-12-20": 3,
-    "2026-12-21": 1
+    "2026-12-21": 2
   },
   "polls": [
     "2026-10-21T05:52:21.201480+00:00",
@@ -144,12 +145,12 @@
     "2026-12-20": true,
     "2026-12-21": true
   },
-  "last_post_ts": 1797844255.234849,
+  "last_post_ts": 1797884390.415421,
   "articles_today": {
-    "2026-12-17": 3,
     "2026-12-18": 2,
     "2026-12-19": 2,
-    "2026-12-20": 2
+    "2026-12-20": 2,
+    "2026-12-21": 1
   },
   "last_digest_week": "2026-W43"
 }
