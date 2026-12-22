@@ -127,13 +127,14 @@
     "2026-12-20-new-federal-tax-compliance-rules-to-impact-coinbase-users-starting-jan",
     "2026-12-20-kraken-eyes-secondary-market-expansion-with-24-7-trading-for-private-s",
     "2026-12-21-strategy-adjusts-bitcoin-floor-to-16-152-following-token-over-issuance",
-    "2026-12-22-solana-validators-face-rising-operational-hurdles-as-voting-costs-reac"
+    "2026-12-22-solana-validators-face-rising-operational-hurdles-as-voting-costs-reac",
+    "2026-12-22-bitmine-immersion-technologies-accumulates-9-3-billion-in-ethereum-res"
   ],
   "daily": {
     "2026-12-19": 3,
     "2026-12-20": 3,
     "2026-12-21": 2,
-    "2026-12-22": 2
+    "2026-12-22": 3
   },
   "polls": [
     "2026-10-21T05:52:21.201480+00:00",
@@ -146,12 +147,12 @@
     "2026-12-21": true,
     "2026-12-22": true
   },
-  "last_post_ts": 1797930674.38834,
+  "last_post_ts": 1797962516.121759,
   "articles_today": {
     "2026-12-19": 2,
     "2026-12-20": 2,
     "2026-12-21": 1,
-    "2026-12-22": 1
+    "2026-12-22": 2
   },
   "last_digest_week": "2026-W43"
 }
