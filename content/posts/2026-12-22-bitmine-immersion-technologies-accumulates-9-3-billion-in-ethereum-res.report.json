@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-22-bitmine-immersion-technologies-accumulates-9-3-billion-in-ethereum-res.md",
+  "title": "BitMine Immersion Technologies Accumulates $9.3 Billion in Ethereum Reserves",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "711 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "1 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "99% unique (most similar: 2026-10-19-bitget-restores-services-following-major-388-million-security-breach.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 10,
+    "usefulness": 9,
+    "readability": 9,
+    "neutrality": 10,
+    "verdict": "This is a model of corporate financial reporting, presenting complex balance sheet shifts with professional distance and necessary context.",
+    "overall": 9.5
+  },
+  "word_count": 711,
+  "decision": "publish"
+}

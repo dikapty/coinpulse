@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-22-solana-validators-face-rising-operational-hurdles-as-voting-costs-reac.md",
+  "title": "Solana Validators Face Rising Operational Hurdles as Voting Costs Reach 108,000 SOL",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "839 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "2 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "99% unique (most similar: 2026-11-03-bitcoin-drops-alongside-treasury-yields-as-80-000-recovery-attempt-fai.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 8,
+    "usefulness": 9,
+    "readability": 8,
+    "neutrality": 9,
+    "verdict": "A well-structured and informative analysis that provides essential context on network economics, though it relies heavily on a single secondary source for its primary data.",
+    "overall": 8.5
+  },
+  "word_count": 839,
+  "decision": "publish"
+}

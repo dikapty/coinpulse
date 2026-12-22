@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-22-trump-imposes-100-tariff-on-u-s-anthracite-coal-imports-on-national-se.md",
+  "title": "Trump Imposes 100% Tariff on U.S. Anthracite Coal Imports on National Security Grounds",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "857 words (min 600)"
+    },
+    "sources": {
+      "ok": false,
+      "detail": "0 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "99% unique (most similar: 2026-12-14-trump-media-divests-20-million-in-bitcoin-amid-broader-market-volatili.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 4,
+    "usefulness": 8,
+    "readability": 9,
+    "neutrality": 9,
+    "verdict": "The article is well-structured and objective, but it relies on hypothetical future dates and vague internal citations that lack verifiable, real-world provenance.",
+    "overall": 7.5
+  },
+  "word_count": 857,
+  "decision": "pending"
+}
