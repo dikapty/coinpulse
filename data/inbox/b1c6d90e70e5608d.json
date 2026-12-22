@@ -1,0 +1,11 @@
+{
+  "id": "b1c6d90e70e5608d",
+  "title": "Bitcoin Lightning is modernizing its wallet infrastructure but the transition comes with a catch",
+  "summary": "The beta adds SQLite and PostgreSQL for fresh wallet setups. Operators using a separate signer must choose watch-only mode when creating a SQL wallet. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+  "source_name": "CryptoSlate",
+  "source_url": "https://cryptoslate.com/bitcoin-lightning-is-modernizing-its-wallet-infrastructure-but-the-transition-comes-with-a-catch/",
+  "category": "crypto",
+  "published": "2026-12-22T12:10:42+00:00",
+  "collected_at": "2026-12-22T14:42:27.701301+00:00",
+  "batch": "20261222-144226"
+}

@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-22-vietnam-securities-regulator-partners-with-certik-and-tether-for-rwa-t.md",
+  "title": "Vietnam Securities Regulator Partners With CertiK and Tether for RWA Tokenization Training",
+  "checks": {
+    "length": {
+      "ok": false,
+      "detail": "462 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "2 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "98% unique (most similar: 2026-11-29-ukraine-advances-crypto-regulatory-framework-with-new-tax-legislation.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 8,
+    "usefulness": 9,
+    "readability": 9,
+    "neutrality": 9,
+    "verdict": "A well-structured, professional report that provides necessary context without resorting to sensationalism or promotional language.",
+    "overall": 8.8
+  },
+  "word_count": 462,
+  "decision": "pending"
+}

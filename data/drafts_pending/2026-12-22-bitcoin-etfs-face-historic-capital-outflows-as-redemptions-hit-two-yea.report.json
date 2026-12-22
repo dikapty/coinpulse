@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-22-bitcoin-etfs-face-historic-capital-outflows-as-redemptions-hit-two-yea.md",
+  "title": "Bitcoin ETFs Face Historic Capital Outflows as Redemptions Hit Two-Year Highs",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "765 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "2 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "99% unique (most similar: 2026-11-22-bitcoin-falls-below-60-000-as-macro-pressures-and-liquidity-shift-to-f.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 5,
+    "usefulness": 7,
+    "readability": 8,
+    "neutrality": 6,
+    "verdict": "The article provides a sophisticated analysis of market mechanics but relies on a single source for its core premise and makes broad, historically contentious comparisons.",
+    "overall": 6.5
+  },
+  "word_count": 765,
+  "decision": "pending"
+}
