@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-23-diverging-trends-investors-shift-capital-from-bitcoin-to-ethereum-etfs.md",
+  "title": "Diverging Trends: Investors Shift Capital from Bitcoin to Ethereum ETFs",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "794 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "8 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "98% unique (most similar: 2026-09-29-bitget-resumes-bitcoin-withdrawals-following-387-million-hack-as-ether.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 9,
+    "usefulness": 8,
+    "readability": 9,
+    "neutrality": 10,
+    "verdict": "The article provides a professionally structured, data-backed analysis of institutional capital flows and regulatory shifts while maintaining a high standard of editorial detachment.",
+    "overall": 9.0
+  },
+  "word_count": 794,
+  "decision": "publish"
+}

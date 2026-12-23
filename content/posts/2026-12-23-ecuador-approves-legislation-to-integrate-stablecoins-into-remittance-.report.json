@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-23-ecuador-approves-legislation-to-integrate-stablecoins-into-remittance-.md",
+  "title": "Ecuador Approves Legislation to Integrate Stablecoins into Remittance Market",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "751 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "2 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "99% unique (most similar: 2026-12-16-us-banks-push-for-stricter-crypto-leverage-limits-as-industry-debate-i.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 9,
+    "usefulness": 9,
+    "readability": 10,
+    "neutrality": 10,
+    "verdict": "This is a model of professional financial journalism: it provides clear context, identifies institutional constraints, avoids speculative hype, and maintains a strictly objective tone.",
+    "overall": 9.5
+  },
+  "word_count": 751,
+  "decision": "publish"
+}

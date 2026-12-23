@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-23-anthropic-cryptography-research-triggers-quantum-security-concerns-in-.md",
+  "title": "Anthropic Cryptography Research Triggers Quantum Security Concerns in Financial Markets",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "762 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "8 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "96% unique (most similar: 2026-09-28-bitget-resumes-bitcoin-withdrawals-following-388-million-security-brea.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 9,
+    "usefulness": 8,
+    "readability": 9,
+    "neutrality": 8,
+    "verdict": "The article provides a structured and well-cited analysis of a complex intersection between AI research and systemic financial security, maintaining a professional tone throughout.",
+    "overall": 8.5
+  },
+  "word_count": 762,
+  "decision": "publish"
+}
