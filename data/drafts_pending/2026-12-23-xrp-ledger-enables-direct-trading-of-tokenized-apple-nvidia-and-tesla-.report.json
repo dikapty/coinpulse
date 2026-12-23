@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-23-xrp-ledger-enables-direct-trading-of-tokenized-apple-nvidia-and-tesla-.md",
+  "title": "XRP Ledger Enables Direct Trading of Tokenized Apple, Nvidia, and Tesla Equities",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "730 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "8 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "98% unique (most similar: 2026-11-24-xrp-faces-record-monthly-decline-as-cryptocurrency-market-volatility-i.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 4,
+    "usefulness": 5,
+    "readability": 7,
+    "neutrality": 8,
+    "verdict": "The article relies on questionable forward-dated temporal references (referencing late 2026 as past/present) and lacks critical details regarding who actually issues, backs, and regulates these tokenized equities on the XRPL.",
+    "overall": 6.0
+  },
+  "word_count": 730,
+  "decision": "pending"
+}

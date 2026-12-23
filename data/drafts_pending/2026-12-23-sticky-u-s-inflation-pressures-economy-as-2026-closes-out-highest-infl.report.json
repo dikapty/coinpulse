@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-23-sticky-u-s-inflation-pressures-economy-as-2026-closes-out-highest-infl.md",
+  "title": "Sticky U.S. Inflation Pressures Economy as 2026 Closes Out Highest Inflation in Four Years",
+  "checks": {
+    "length": {
+      "ok": false,
+      "detail": "597 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "11 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "94% unique (most similar: 2026-10-05-global-markets-diverge-on-shifting-interest-rate-expectations-and-regi.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 1,
+    "usefulness": 2,
+    "readability": 4,
+    "neutrality": 9,
+    "verdict": "The piece fails fundamentally on facts due to severe temporal hallucination—attributing real-world 2021 data to December 2026—and relies heavily on repetitive, content-free padding.",
+    "overall": 4.0
+  },
+  "word_count": 597,
+  "decision": "pending"
+}

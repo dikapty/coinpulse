@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-23-cyberattack-concerns-drive-investor-interest-in-xerox-and-kodak-shares.md",
+  "title": "Cyberattack Concerns Drive Investor Interest in Xerox and Kodak Shares",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "908 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "4 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "98% unique (most similar: 2026-11-27-ai-usage-surges-as-revenue-growth-lags-behind-token-consumption.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 4,
+    "usefulness": 6,
+    "readability": 7,
+    "neutrality": 8,
+    "verdict": "The piece provides decent thematic context around physical data storage as an air-gapped security measure, but it severely lacks concrete financial metrics, stock price data, and specific company details to justify its market-movement claims.",
+    "overall": 6.3
+  },
+  "word_count": 908,
+  "decision": "pending"
+}
