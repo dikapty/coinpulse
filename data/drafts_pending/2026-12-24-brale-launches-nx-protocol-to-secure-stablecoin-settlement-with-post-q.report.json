@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-24-brale-launches-nx-protocol-to-secure-stablecoin-settlement-with-post-q.md",
+  "title": "Brale Launches Nx Protocol to Secure Stablecoin Settlement with Post-Quantum Cryptography",
+  "checks": {
+    "length": {
+      "ok": false,
+      "detail": "535 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "2 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "97% unique (most similar: 2026-12-19-quantum-computing-threatens-bitcoin-infrastructure-custodians-and-cros.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 7,
+    "usefulness": 6,
+    "readability": 4,
+    "neutrality": 9,
+    "verdict": "While the article maintains high neutrality, it relies heavily on dense repetitive fluff and lacks concrete metrics or technical specifics regarding the actual protocol launch.",
+    "overall": 6.5
+  },
+  "word_count": 535,
+  "decision": "pending"
+}

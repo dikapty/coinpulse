@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-24-bitcoin-trades-near-47-000-ahead-of-christmas-following-volatile-liqui.md",
+  "title": "Bitcoin Trades Near $47,000 Ahead of Christmas Following Volatile Liquidation Spike",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "652 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "5 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "97% unique (most similar: 2026-11-22-bitcoin-falls-below-60-000-as-macro-pressures-and-liquidity-shift-to-f.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 4,
+    "usefulness": 6,
+    "readability": 8,
+    "neutrality": 9,
+    "verdict": "The piece reads smoothly and maintains professional neutrality, but it uncritically repeats a highly implausible core factual claim regarding Anthropic research notes driving Bitcoin liquidations.",
+    "overall": 6.8
+  },
+  "word_count": 652,
+  "decision": "pending"
+}

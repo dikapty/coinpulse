@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-24-volatility-strategy-why-some-investors-buy-stocks-during-vix-spikes-ab.md",
+  "title": "Volatility Strategy: Why Some Investors Buy Stocks During VIX Spikes Above 30",
+  "checks": {
+    "length": {
+      "ok": false,
+      "detail": "590 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "2 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "98% unique (most similar: 2026-10-02-diverging-monetary-policies-fed-holds-steady-as-bank-of-japan-signals-.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 6,
+    "usefulness": 6,
+    "readability": 4,
+    "neutrality": 9,
+    "verdict": "While neutral and structurally coherent, the article relies on a hallucinated future dateline, buries its core concept in extreme wordiness, and reads more like a generic textbook explainer than actionable financial news.",
+    "overall": 6.3
+  },
+  "word_count": 590,
+  "decision": "pending"
+}
