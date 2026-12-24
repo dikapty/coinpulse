@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-24-bitcoin-prepares-for-volatility-impact-ahead-of-10-billion-options-exp.md",
+  "title": "Bitcoin Prepares for Volatility Impact Ahead of $10 Billion Options Expiration",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "701 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "2 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "99% unique (most similar: 2026-10-25-uae-led-global-operation-flags-39-billion-linked-to-crypto-and-online-.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 7,
+    "usefulness": 8,
+    "readability": 9,
+    "neutrality": 10,
+    "verdict": "A neutral, highly readable, and educational piece on derivatives mechanics, though held back by a fictional future date and repetitive explanations of holiday liquidity.",
+    "overall": 8.5
+  },
+  "word_count": 701,
+  "decision": "publish"
+}

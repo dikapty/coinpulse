@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-24-us-regulators-sue-california-to-protect-kalshi-s-sports-prediction-mar.md",
+  "title": "US Regulators Sue California to Protect Kalshi’s Sports Prediction Markets",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "768 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "4 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "98% unique (most similar: 2026-09-30-bitcoin-slips-to-82-000-as-macro-economic-pressures-and-regulatory-cha.md)"
+    },
+    "forbidden": {
+      "ok": false,
+      "detail": "gambling"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 4,
+    "usefulness": 7,
+    "readability": 6,
+    "neutrality": 9,
+    "verdict": "The article is severely compromised by a false premise—Kalshi sued California, not the US government/CFTC—though it otherwise offers decent analytical context regarding federal preemption.",
+    "overall": 6.5
+  },
+  "word_count": 768,
+  "decision": "reject"
+}
