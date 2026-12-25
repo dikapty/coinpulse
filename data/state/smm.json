@@ -132,13 +132,14 @@
     "2026-12-23-ecuador-approves-legislation-to-integrate-stablecoins-into-remittance-",
     "2026-12-23-diverging-trends-investors-shift-capital-from-bitcoin-to-ethereum-etfs",
     "2026-12-24-china-seeks-to-expand-bitcoin-mining-definition-to-include-equipment-s",
-    "2026-12-24-bitcoin-prepares-for-volatility-impact-ahead-of-10-billion-options-exp"
+    "2026-12-24-bitcoin-prepares-for-volatility-impact-ahead-of-10-billion-options-exp",
+    "2026-12-23-anthropic-cryptography-research-triggers-quantum-security-concerns-in-"
   ],
   "daily": {
     "2026-12-22": 3,
     "2026-12-23": 3,
     "2026-12-24": 3,
-    "2026-12-25": 1
+    "2026-12-25": 2
   },
   "polls": [
     "2026-10-21T05:52:21.201480+00:00",
@@ -151,12 +152,12 @@
     "2026-12-24": true,
     "2026-12-25": true
   },
-  "last_post_ts": 1798158166.915853,
+  "last_post_ts": 1798189964.844844,
   "articles_today": {
-    "2026-12-21": 1,
     "2026-12-22": 2,
     "2026-12-23": 2,
-    "2026-12-24": 2
+    "2026-12-24": 2,
+    "2026-12-25": 1
   },
   "last_digest_week": "2026-W43"
 }
