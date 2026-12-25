@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-25-crypto-security-under-scrutiny-as-2026-hacks-exceed-9-billion.md",
+  "title": "Crypto Security Under Scrutiny as 2026 Hacks Exceed $9 Billion",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "730 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "9 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "91% unique (most similar: 2026-11-08-riot-platforms-signs-28-billion-ai-data-center-lease-with-anthropic-fo.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 1,
+    "usefulness": 2,
+    "readability": 8,
+    "neutrality": 9,
+    "verdict": "The piece reads professionally, but it invents futuristic 2026 dates and data while misrepresenting past sources, failing basic factual standards.",
+    "overall": 5.0
+  },
+  "word_count": 730,
+  "decision": "pending"
+}

@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-25-bitcoin-rebounds-to-49-000-ahead-of-9-5-billion-christmas-options-expi.md",
+  "title": "Bitcoin Rebounds to $49,000 Ahead of $9.5 Billion Christmas Options Expiry",
+  "checks": {
+    "length": {
+      "ok": false,
+      "detail": "513 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "5 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "98% unique (most similar: 2026-11-15-bitcoin-on-chain-signal-hints-at-value-level-following-1-billion-etf-o.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 9,
+    "usefulness": 8,
+    "readability": 8,
+    "neutrality": 10,
+    "verdict": "A well-balanced, objective summary of market conditions that effectively context-checks headline hype using historical data.",
+    "overall": 8.8
+  },
+  "word_count": 513,
+  "decision": "pending"
+}

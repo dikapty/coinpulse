@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-25-bitdeer-reports-record-q3-revenue-of-320-7-million-as-net-loss-reaches.md",
+  "title": "Bitdeer Reports Record Q3 Revenue of $320.7 Million as Net Loss Reaches $125.5 Million",
+  "checks": {
+    "length": {
+      "ok": false,
+      "detail": "549 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "2 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "96% unique (most similar: 2026-12-06-openai-and-anthropic-identify-cryptography-weaknesses-urge-transition-.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 1,
+    "usefulness": 4,
+    "readability": 7,
+    "neutrality": 10,
+    "verdict": "The article is severely compromised by hallucinations, citing third-quarter 2026 financial results that have not occurred, rendering the entire piece unpublishable despite its neutral tone.",
+    "overall": 5.5
+  },
+  "word_count": 549,
+  "decision": "pending"
+}
