@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-25-decentralized-finance-sector-faces-strategic-shift-following-2026-down.md",
+  "title": "Decentralized Finance Sector Faces Strategic Shift Following 2026 Downturn",
+  "checks": {
+    "length": {
+      "ok": false,
+      "detail": "530 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "8 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "98% unique (most similar: 2026-10-31-binance-hackers-deploy-novel-laundering-tactics-as-stolen-crypto-funds.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 2,
+    "usefulness": 3,
+    "readability": 4,
+    "neutrality": 6,
+    "verdict": "The piece fails basic newsroom standards by citing forward-dated, non-existent sources (December 2026) and leaning heavily on generic fluff and AI-generated price speculation rather than substantive financial analysis.",
+    "overall": 3.8
+  },
+  "word_count": 530,
+  "decision": "pending"
+}
