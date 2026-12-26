@@ -134,13 +134,14 @@
     "2026-12-24-china-seeks-to-expand-bitcoin-mining-definition-to-include-equipment-s",
     "2026-12-24-bitcoin-prepares-for-volatility-impact-ahead-of-10-billion-options-exp",
     "2026-12-23-anthropic-cryptography-research-triggers-quantum-security-concerns-in-",
-    "2026-12-21-brazil-s-mercado-bitcoin-suspends-operations-following-40-million-secu"
+    "2026-12-21-brazil-s-mercado-bitcoin-suspends-operations-following-40-million-secu",
+    "2026-12-26-lido-node-operator-launchnodes-prepares-ethereum-validator-exit-follow"
   ],
   "daily": {
     "2026-12-23": 3,
     "2026-12-24": 3,
     "2026-12-25": 3,
-    "2026-12-26": 1
+    "2026-12-26": 2
   },
   "polls": [
     "2026-10-21T05:52:21.201480+00:00",
@@ -153,12 +154,12 @@
     "2026-12-25": true,
     "2026-12-26": true
   },
-  "last_post_ts": 1798244101.797226,
+  "last_post_ts": 1798274891.357916,
   "articles_today": {
-    "2026-12-22": 2,
     "2026-12-23": 2,
     "2026-12-24": 2,
-    "2026-12-25": 2
+    "2026-12-25": 2,
+    "2026-12-26": 1
   },
   "last_digest_week": "2026-W43"
 }
