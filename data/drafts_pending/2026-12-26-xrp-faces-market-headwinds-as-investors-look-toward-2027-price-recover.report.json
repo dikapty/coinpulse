@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-26-xrp-faces-market-headwinds-as-investors-look-toward-2027-price-recover.md",
+  "title": "XRP Faces Market Headwinds as Investors Look Toward 2027 Price Recovery",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "894 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "12 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "99% unique (most similar: 2026-11-24-xrp-faces-record-monthly-decline-as-cryptocurrency-market-volatility-i.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": false,
+      "detail": "guaranteed"
+    }
+  },
+  "score": {
+    "facts": 6,
+    "usefulness": 4,
+    "readability": 7,
+    "neutrality": 8,
+    "verdict": "The article is overly repetitive and relies on speculative AI-generated price sentiment rather than concrete, independent financial analysis.",
+    "overall": 6.3
+  },
+  "word_count": 894,
+  "decision": "pending"
+}

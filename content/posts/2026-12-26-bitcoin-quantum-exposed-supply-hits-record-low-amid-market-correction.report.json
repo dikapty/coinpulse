@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-26-bitcoin-quantum-exposed-supply-hits-record-low-amid-market-correction.md",
+  "title": "Bitcoin Quantum-Exposed Supply Hits Record Low Amid Market Correction",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "847 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "2 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "99% unique (most similar: 2026-11-05-bitcoin-holds-near-80-000-following-democratic-congressional-sweep.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 8,
+    "usefulness": 7,
+    "readability": 8,
+    "neutrality": 9,
+    "verdict": "The article provides a competent, balanced analysis of a technical trend, though it leans slightly on speculative interpretations of chain data to fill out its narrative.",
+    "overall": 8.0
+  },
+  "word_count": 847,
+  "decision": "publish"
+}
