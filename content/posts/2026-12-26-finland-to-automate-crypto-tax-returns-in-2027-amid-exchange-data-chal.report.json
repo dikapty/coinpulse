@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-26-finland-to-automate-crypto-tax-returns-in-2027-amid-exchange-data-chal.md",
+  "title": "Finland to Automate Crypto Tax Returns in 2027 Amid Exchange Data Challenges",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "612 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "3 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "98% unique (most similar: 2026-12-16-us-banks-push-for-stricter-crypto-leverage-limits-as-industry-debate-i.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 9,
+    "usefulness": 8,
+    "readability": 8,
+    "neutrality": 9,
+    "verdict": "A well-structured, objective report that accurately conveys the news and its technical hurdles, though it relies heavily on a single secondary source and includes an unnecessary, shoehorned disclaimer.",
+    "overall": 8.5
+  },
+  "word_count": 612,
+  "decision": "publish"
+}

@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-26-lido-node-operator-launchnodes-prepares-ethereum-validator-exit-follow.md",
+  "title": "Lido Node Operator Launchnodes Prepares Ethereum Validator Exit Following Security Breach",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "743 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "2 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "97% unique (most similar: 2026-12-06-openai-and-anthropic-identify-cryptography-weaknesses-urge-transition-.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 7,
+    "usefulness": 8,
+    "readability": 9,
+    "neutrality": 9,
+    "verdict": "The article provides a clear and professional technical summary of a protocol incident, though it relies on secondary reporting for key metrics rather than primary on-chain verification.",
+    "overall": 8.3
+  },
+  "word_count": 743,
+  "decision": "publish"
+}

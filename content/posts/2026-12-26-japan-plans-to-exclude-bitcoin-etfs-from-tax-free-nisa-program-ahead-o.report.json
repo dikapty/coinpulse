@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-26-japan-plans-to-exclude-bitcoin-etfs-from-tax-free-nisa-program-ahead-o.md",
+  "title": "Japan Plans to Exclude Bitcoin ETFs From Tax-Free NISA Program Ahead of Anticipated 2028 Launch",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "621 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "3 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "98% unique (most similar: 2026-12-05-bitcoin-flash-crash-triggers-market-turmoil-as-btc-briefly-drops-towar.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 8,
+    "usefulness": 9,
+    "readability": 7,
+    "neutrality": 10,
+    "verdict": "An informative, balanced piece that effectively contextualizes Japanese regulatory policy, though it suffers from repetitive phrasing and redundant sections.",
+    "overall": 8.5
+  },
+  "word_count": 621,
+  "decision": "publish"
+}
