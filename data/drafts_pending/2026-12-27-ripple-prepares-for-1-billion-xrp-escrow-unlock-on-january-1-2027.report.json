@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-27-ripple-prepares-for-1-billion-xrp-escrow-unlock-on-january-1-2027.md",
+  "title": "Ripple Prepares for 1 Billion XRP Escrow Unlock on January 1, 2027",
+  "checks": {
+    "length": {
+      "ok": false,
+      "detail": "476 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "2 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "97% unique (most similar: 2026-09-30-crypto-market-shifts-new-investment-vehicles-debut-alongside-governanc.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 6,
+    "usefulness": 4,
+    "readability": 8,
+    "neutrality": 10,
+    "verdict": "While neutral and clear, the article stretches a routine, pre-programmed monthly event into a non-news article confused by inaccurate temporal references to late 2026.",
+    "overall": 7.0
+  },
+  "word_count": 476,
+  "decision": "pending"
+}

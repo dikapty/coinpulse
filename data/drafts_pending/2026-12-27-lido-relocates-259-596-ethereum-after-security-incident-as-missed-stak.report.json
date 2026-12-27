@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-27-lido-relocates-259-596-ethereum-after-security-incident-as-missed-stak.md",
+  "title": "Lido Relocates 259,596 Ethereum After Security Incident as Missed Staking Rewards Issue Emerges",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "613 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "1 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "98% unique (most similar: 2026-11-27-bit-digital-faces-treasury-strain-after-borrowing-ethereum-assets-for-.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 4,
+    "usefulness": 6,
+    "readability": 7,
+    "neutrality": 8,
+    "verdict": "The article provides decent market context and maintains a neutral tone, but it severely fails basic fact-checking by hallucinating a timestamp nearly a year into the future (December 27, 2026).",
+    "overall": 6.3
+  },
+  "word_count": 613,
+  "decision": "pending"
+}

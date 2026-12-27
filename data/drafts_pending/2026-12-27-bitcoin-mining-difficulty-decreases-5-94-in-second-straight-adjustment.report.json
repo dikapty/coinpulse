@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-27-bitcoin-mining-difficulty-decreases-5-94-in-second-straight-adjustment.md",
+  "title": "Bitcoin Mining Difficulty Decreases 5.94% in Second Straight Adjustment",
+  "checks": {
+    "length": {
+      "ok": false,
+      "detail": "535 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "7 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "98% unique (most similar: 2026-11-06-530-million-drained-from-bitcoin-and-ethereum-etfs-following-wall-stre.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 9,
+    "usefulness": 7,
+    "readability": 7,
+    "neutrality": 10,
+    "verdict": "The piece is factually accurate and strictly neutral, but it suffers from repetitive phrasing and introduces somewhat tangential market coverage rather than deeply analyzing the root causes of the hash rate drop.",
+    "overall": 8.3
+  },
+  "word_count": 535,
+  "decision": "pending"
+}
