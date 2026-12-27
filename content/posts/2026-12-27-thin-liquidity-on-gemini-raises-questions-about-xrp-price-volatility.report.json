@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-27-thin-liquidity-on-gemini-raises-questions-about-xrp-price-volatility.md",
+  "title": "Thin Liquidity on Gemini Raises Questions About XRP Price Volatility",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "768 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "1 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "99% unique (most similar: 2026-10-29-mexc-reports-substantial-growth-in-tokenized-asset-trading-amid-ai-inf.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 9,
+    "usefulness": 8,
+    "readability": 9,
+    "neutrality": 9,
+    "verdict": "A well-structured, professional report that provides necessary technical context for liquidity issues, though it suffers from some extraneous filler in the latter sections.",
+    "overall": 8.8
+  },
+  "word_count": 768,
+  "decision": "publish"
+}

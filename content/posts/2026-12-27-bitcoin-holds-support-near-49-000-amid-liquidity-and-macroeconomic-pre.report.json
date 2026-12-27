@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-27-bitcoin-holds-support-near-49-000-amid-liquidity-and-macroeconomic-pre.md",
+  "title": "Bitcoin Holds Support Near $49,000 Amid Liquidity and Macroeconomic Pressures",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "828 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "8 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "99% unique (most similar: 2026-10-19-gold-prices-climb-as-market-weighs-fed-policy-outlook-amid-warsh-remar.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 8,
+    "usefulness": 7,
+    "readability": 9,
+    "neutrality": 9,
+    "verdict": "A well-structured and disciplined report that effectively synthesizes macroeconomic context with crypto-specific developments while avoiding speculative bias.",
+    "overall": 8.3
+  },
+  "word_count": 828,
+  "decision": "publish"
+}

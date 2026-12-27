@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-27-uae-backed-entity-transfers-49-stake-in-trump-affiliated-crypto-firm-t.md",
+  "title": "UAE-Backed Entity Transfers 49% Stake in Trump-Affiliated Crypto Firm to Charitable Trust",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "875 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "4 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "99% unique (most similar: 2026-12-21-brazil-s-mercado-bitcoin-suspends-operations-following-40-million-secu.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 2,
+    "usefulness": 7,
+    "readability": 8,
+    "neutrality": 6,
+    "verdict": "The article utilizes authoritative tone and structure but is built upon entirely fabricated news events and non-existent historical data points.",
+    "overall": 5.8
+  },
+  "word_count": 875,
+  "decision": "pending"
+}
