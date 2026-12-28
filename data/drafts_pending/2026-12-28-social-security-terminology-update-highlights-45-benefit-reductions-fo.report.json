@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-28-social-security-terminology-update-highlights-45-benefit-reductions-fo.md",
+  "title": "Social Security Terminology Update Highlights 45% Benefit Reductions for Age 62 Claims",
+  "checks": {
+    "length": {
+      "ok": false,
+      "detail": "440 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "3 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "97% unique (most similar: 2026-11-20-tech-sell-off-deepens-as-white-house-threats-fail-to-halt-market-decli.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 4,
+    "usefulness": 6,
+    "readability": 7,
+    "neutrality": 8,
+    "verdict": "The article misstates basic Social Security mechanics—early filing yields a maximum 30% cut, not 45%—and hallucinates a date in the future (December 28, 2026), severely undermining its factual integrity.",
+    "overall": 6.3
+  },
+  "word_count": 440,
+  "decision": "pending"
+}

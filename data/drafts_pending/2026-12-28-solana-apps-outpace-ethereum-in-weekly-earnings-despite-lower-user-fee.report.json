@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-28-solana-apps-outpace-ethereum-in-weekly-earnings-despite-lower-user-fee.md",
+  "title": "Solana Apps Outpace Ethereum in Weekly Earnings Despite Lower User Fees",
+  "checks": {
+    "length": {
+      "ok": false,
+      "detail": "597 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "3 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "98% unique (most similar: 2026-11-27-bit-digital-faces-treasury-strain-after-borrowing-ethereum-assets-for-.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 9,
+    "usefulness": 8,
+    "readability": 9,
+    "neutrality": 10,
+    "verdict": "The article provides a technically sound and balanced comparison of blockchain economic models, though it relies on a single secondary source for its primary data points.",
+    "overall": 9.0
+  },
+  "word_count": 597,
+  "decision": "pending"
+}
