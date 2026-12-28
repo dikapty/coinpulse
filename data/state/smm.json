@@ -139,13 +139,14 @@
     "2026-12-26-market-concentration-and-volatility-analyzing-the-latest-trends-in-bit",
     "2026-12-26-japan-plans-to-exclude-bitcoin-etfs-from-tax-free-nisa-program-ahead-o",
     "2026-12-27-thin-liquidity-on-gemini-raises-questions-about-xrp-price-volatility",
-    "2026-12-28-mt-gox-transfers-1-66-billion-in-bitcoin-following-six-month-dormancy"
+    "2026-12-28-mt-gox-transfers-1-66-billion-in-bitcoin-following-six-month-dormancy",
+    "2026-12-28-donald-trump-sharpens-attack-on-federal-reserve-calling-it-america-s-m"
   ],
   "daily": {
     "2026-12-25": 3,
     "2026-12-26": 4,
     "2026-12-27": 2,
-    "2026-12-28": 2
+    "2026-12-28": 3
   },
   "polls": [
     "2026-10-21T05:52:21.201480+00:00",
@@ -158,12 +159,12 @@
     "2026-12-27": true,
     "2026-12-28": true
   },
-  "last_post_ts": 1798451879.400799,
+  "last_post_ts": 1798493720.830026,
   "articles_today": {
     "2026-12-25": 2,
     "2026-12-26": 3,
     "2026-12-27": 1,
-    "2026-12-28": 1
+    "2026-12-28": 2
   },
   "last_digest_week": "2026-W43"
 }
