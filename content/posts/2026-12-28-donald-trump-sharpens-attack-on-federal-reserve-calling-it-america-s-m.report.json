@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-28-donald-trump-sharpens-attack-on-federal-reserve-calling-it-america-s-m.md",
+  "title": "Donald Trump Sharpens Attack on Federal Reserve, Calling It America's 'Most Dangerous Enemy'",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "647 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "6 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "97% unique (most similar: 2026-10-06-house-democrat-introduces-bill-to-ban-candidates-from-trading-election.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 9,
+    "usefulness": 8,
+    "readability": 9,
+    "neutrality": 9,
+    "verdict": "This is a clean, well-structured report that successfully contextualizes political rhetoric within broader macroeconomic mechanics without resorting to bias.",
+    "overall": 8.8
+  },
+  "word_count": 647,
+  "decision": "publish"
+}

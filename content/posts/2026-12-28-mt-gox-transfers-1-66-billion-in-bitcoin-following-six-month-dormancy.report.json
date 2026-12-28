@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-28-mt-gox-transfers-1-66-billion-in-bitcoin-following-six-month-dormancy.md",
+  "title": "Mt. Gox Transfers $1.66 Billion in Bitcoin Following Six-Month Dormancy",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "706 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "7 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "93% unique (most similar: 2026-10-26-anchorpoint-delays-retail-stablecoin-timeline-to-prioritize-operationa.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 9,
+    "usefulness": 8,
+    "readability": 9,
+    "neutrality": 10,
+    "verdict": "A disciplined, professional report that effectively contextualizes historical data without succumbing to market hysteria or speculative advice.",
+    "overall": 9.0
+  },
+  "word_count": 706,
+  "decision": "publish"
+}

@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-28-bitcoin-falls-to-48-000-amid-us-military-strike-on-cuba-and-mt-gox-wal.md",
+  "title": "Bitcoin Falls to $48,000 Amid US Military Strike on Cuba and Mt. Gox Wallet Activity",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "634 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "5 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "97% unique (most similar: 2026-11-22-bitcoin-market-volatility-leads-to-55k-low-and-localized-kraken-cad-gl.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 1,
+    "usefulness": 2,
+    "readability": 8,
+    "neutrality": 8,
+    "verdict": "The article is well-structured and written neutrally, but it fails completely on factual accuracy by presenting fictional future events—such as a US military strike on Cuba in December 2026—as real news.",
+    "overall": 4.8
+  },
+  "word_count": 634,
+  "decision": "pending"
+}
