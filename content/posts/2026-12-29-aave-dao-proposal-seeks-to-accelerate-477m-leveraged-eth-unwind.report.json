@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-29-aave-dao-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind.md",
+  "title": "Aave DAO Proposal Seeks to Accelerate $477M Leveraged ETH Unwind",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "948 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "1 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "98% unique (most similar: 2026-10-11-bitcoin-price-declines-amid-heightened-geopolitical-tensions-and-oil-m.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 8,
+    "usefulness": 9,
+    "readability": 8,
+    "neutrality": 9,
+    "verdict": "A well-structured and context-rich analysis of DeFi governance, though it occasionally drifts into speculative commentary regarding broader market implications.",
+    "overall": 8.5
+  },
+  "word_count": 948,
+  "decision": "publish"
+}

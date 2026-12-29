@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-29-vietnam-sets-june-2027-deadline-for-crypto-compliance-following-licens.md",
+  "title": "Vietnam Sets June 2027 Deadline for Crypto Compliance Following Licensing Overhaul",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "878 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "3 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "99% unique (most similar: 2026-10-13-bitcoin-price-volatility-intensifies-amid-major-liquidations-and-tech-.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 8,
+    "usefulness": 9,
+    "readability": 9,
+    "neutrality": 9,
+    "verdict": "The article provides a clear and professional analysis of the regulatory shift, though it relies on secondary sources that simulate a future date of late 2026/2027.",
+    "overall": 8.8
+  },
+  "word_count": 878,
+  "decision": "publish"
+}
