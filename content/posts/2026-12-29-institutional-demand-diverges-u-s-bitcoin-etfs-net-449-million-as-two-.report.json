@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-29-institutional-demand-diverges-u-s-bitcoin-etfs-net-449-million-as-two-.md",
+  "title": "Institutional Demand Diverges: U.S. Bitcoin ETFs Net $449 Million as Two Funds Dominate Inflows",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "759 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "4 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "97% unique (most similar: 2026-10-09-nasdaq-ceo-adena-friedman-tokenization-to-unleash-tens-of-billions-in-.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 6,
+    "usefulness": 7,
+    "readability": 8,
+    "neutrality": 9,
+    "verdict": "The article provides sound market analysis and neutral framing, but it is severely undermined by a hallucinated future date (December 29, 2026) and a forced, unnatural transition between spot ETFs and options dynamics.",
+    "overall": 7.5
+  },
+  "word_count": 759,
+  "decision": "publish"
+}
