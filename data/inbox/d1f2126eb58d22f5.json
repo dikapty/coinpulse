@@ -1,0 +1,11 @@
+{
+  "id": "d1f2126eb58d22f5",
+  "title": "FBI Investigates Hack That Stole Code From Google’s Most Powerful AI Model",
+  "summary": "Google confirmed a hacker stole code from two Gemini models over Christmas but hasn't disclosed whether the attacker also obtained the weights that could allow someone to recreate them independently.",
+  "source_name": "Decrypt",
+  "source_url": "https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model",
+  "category": "crypto",
+  "published": "2026-12-29T20:34:57+00:00",
+  "collected_at": "2026-12-30T07:28:41.194056+00:00",
+  "batch": "20261230-072840"
+}

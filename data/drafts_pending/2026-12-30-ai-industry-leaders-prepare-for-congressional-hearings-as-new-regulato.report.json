@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-30-ai-industry-leaders-prepare-for-congressional-hearings-as-new-regulato.md",
+  "title": "AI Industry Leaders Prepare for Congressional Hearings as New Regulatory Push Begins",
+  "checks": {
+    "length": {
+      "ok": false,
+      "detail": "573 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "4 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "97% unique (most similar: 2026-11-27-ai-usage-surges-as-revenue-growth-lags-behind-token-consumption.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 9,
+    "usefulness": 8,
+    "readability": 9,
+    "neutrality": 9,
+    "verdict": "A well-structured, professional report that effectively frames regulatory risks within the context of market competition while maintaining strict editorial distance.",
+    "overall": 8.8
+  },
+  "word_count": 573,
+  "decision": "pending"
+}

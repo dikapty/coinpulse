@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-30-aave-restricts-chainlink-deposits-while-scaling-coinbase-wrapped-bitco.md",
+  "title": "Aave Restricts Chainlink Deposits While Scaling Coinbase Wrapped Bitcoin Capacity",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "641 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "2 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "99% unique (most similar: 2026-10-31-banking-sector-faces-349b-risk-from-private-credit-s-cashless-loan-int.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 9,
+    "usefulness": 8,
+    "readability": 9,
+    "neutrality": 10,
+    "verdict": "A technically sound and objective report that effectively explains the functional implications of protocol risk management, though it relies on secondary reporting rather than primary on-chain verification.",
+    "overall": 9.0
+  },
+  "word_count": 641,
+  "decision": "publish"
+}
