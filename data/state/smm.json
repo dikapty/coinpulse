@@ -142,13 +142,14 @@
     "2026-12-28-mt-gox-transfers-1-66-billion-in-bitcoin-following-six-month-dormancy",
     "2026-12-28-donald-trump-sharpens-attack-on-federal-reserve-calling-it-america-s-m",
     "2026-12-29-vietnam-sets-june-2027-deadline-for-crypto-compliance-following-licens",
-    "2026-12-30-coinbase-exploit-analysis-attacker-used-single-usdc-pool-to-create-178"
+    "2026-12-30-coinbase-exploit-analysis-attacker-used-single-usdc-pool-to-create-178",
+    "2026-12-30-aave-restricts-chainlink-deposits-while-scaling-coinbase-wrapped-bitco"
   ],
   "daily": {
     "2026-12-27": 2,
     "2026-12-28": 3,
     "2026-12-29": 2,
-    "2026-12-30": 2
+    "2026-12-30": 3
   },
   "polls": [
     "2026-10-21T05:52:21.201480+00:00",
@@ -161,12 +162,12 @@
     "2026-12-29": true,
     "2026-12-30": true
   },
-  "last_post_ts": 1798623246.525506,
+  "last_post_ts": 1798655614.118846,
   "articles_today": {
     "2026-12-27": 1,
     "2026-12-28": 2,
     "2026-12-29": 1,
-    "2026-12-30": 1
+    "2026-12-30": 2
   },
   "last_digest_week": "2026-W43"
 }
