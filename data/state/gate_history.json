@@ -2536,5 +2536,23 @@
     "title": "Coinbase Exploit Analysis: Attacker Used Single USDC Pool to Create $178 Million in Apparent Deposits",
     "decision": "publish",
     "score": 8.3
+  },
+  {
+    "file": "2026-12-30-21shares-shuts-down-solana-etf-following-100-million-in-net-outflows.md",
+    "title": "21Shares Shuts Down Solana ETF Following $100 Million in Net Outflows",
+    "decision": "publish",
+    "score": 9.0
+  },
+  {
+    "file": "2026-12-30-federal-reserve-minutes-signal-aggressive-stance-as-inflation-fight-st.md",
+    "title": "Federal Reserve Minutes Signal Aggressive Stance as Inflation Fight Stalls",
+    "decision": "publish",
+    "score": 8.3
+  },
+  {
+    "file": "2026-12-30-federal-reserve-minutes-signal-continued-aggressive-stance-on-interest.md",
+    "title": "Federal Reserve Minutes Signal Continued Aggressive Stance on Interest Rates",
+    "decision": "pending",
+    "score": 7.0
   }
 ]

@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-30-federal-reserve-minutes-signal-aggressive-stance-as-inflation-fight-st.md",
+  "title": "Federal Reserve Minutes Signal Aggressive Stance as Inflation Fight Stalls",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "755 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "4 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "97% unique (most similar: 2026-11-18-federal-reserve-expresses-heightened-concern-over-inflation-persistenc.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 8,
+    "usefulness": 9,
+    "readability": 7,
+    "neutrality": 9,
+    "verdict": "The article provides a competent, context-rich summary of central bank policy, though it suffers from repetitive phrasing and academic verbosity that hinders professional clarity.",
+    "overall": 8.3
+  },
+  "word_count": 755,
+  "decision": "publish"
+}

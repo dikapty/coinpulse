@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-30-21shares-shuts-down-solana-etf-following-100-million-in-net-outflows.md",
+  "title": "21Shares Shuts Down Solana ETF Following $100 Million in Net Outflows",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "777 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "2 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "99% unique (most similar: 2026-12-29-aave-dao-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 8,
+    "usefulness": 9,
+    "readability": 9,
+    "neutrality": 10,
+    "verdict": "A well-structured, professional analysis that avoids sensationalism and clearly explains the structural risks of crypto-linked investment vehicles.",
+    "overall": 9.0
+  },
+  "word_count": 777,
+  "decision": "publish"
+}

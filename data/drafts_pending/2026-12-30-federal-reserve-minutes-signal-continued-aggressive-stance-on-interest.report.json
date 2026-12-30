@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-30-federal-reserve-minutes-signal-continued-aggressive-stance-on-interest.md",
+  "title": "Federal Reserve Minutes Signal Continued Aggressive Stance on Interest Rates",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "714 words (min 600)"
+    },
+    "sources": {
+      "ok": false,
+      "detail": "0 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "97% unique (most similar: 2026-11-18-federal-reserve-expresses-heightened-concern-over-inflation-persistenc.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 4,
+    "usefulness": 7,
+    "readability": 8,
+    "neutrality": 9,
+    "verdict": "While the writing style is professional and objective, the reliance on a singular, self-referential placeholder citation undermines the credibility of the data provided.",
+    "overall": 7.0
+  },
+  "word_count": 714,
+  "decision": "pending"
+}
