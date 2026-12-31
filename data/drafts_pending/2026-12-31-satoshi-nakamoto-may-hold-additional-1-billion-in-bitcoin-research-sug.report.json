@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-31-satoshi-nakamoto-may-hold-additional-1-billion-in-bitcoin-research-sug.md",
+  "title": "Satoshi Nakamoto May Hold Additional $1 Billion in Bitcoin, Research Suggests",
+  "checks": {
+    "length": {
+      "ok": false,
+      "detail": "575 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "7 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "96% unique (most similar: 2026-09-29-bitget-resumes-bitcoin-withdrawals-following-387-million-hack-as-ether.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 3,
+    "usefulness": 5,
+    "readability": 8,
+    "neutrality": 8,
+    "verdict": "The piece reads smoothly and remains objective, but it relies on anachronistic futuristic dates (December 2026) and fails to explain the complex technical mechanism linking a 50 BTC reward to an extra 20,800 BTC.",
+    "overall": 6.0
+  },
+  "word_count": 575,
+  "decision": "pending"
+}

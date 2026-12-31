@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-31-ethereum-spot-etfs-see-85-drop-in-december-outflows-as-blackrock-etha-.md",
+  "title": "Ethereum Spot ETFs See 85% Drop in December Outflows as BlackRock ETHA Offsets Broader Selling",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "720 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "1 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "98% unique (most similar: 2026-11-08-riot-platforms-signs-28-billion-ai-data-center-lease-with-anthropic-fo.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 4,
+    "usefulness": 5,
+    "readability": 6,
+    "neutrality": 9,
+    "verdict": "The article uses sound analytical structure and maintains neutrality, but it relies on completely fictional futuristic dates (December 2026) alongside hallucinatory details (e.g., Zcash ETFs) not present in the cited source.",
+    "overall": 6.0
+  },
+  "word_count": 720,
+  "decision": "pending"
+}

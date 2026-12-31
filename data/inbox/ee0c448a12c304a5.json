@@ -1,0 +1,11 @@
+{
+  "id": "ee0c448a12c304a5",
+  "title": "This Is What’s Happening Inside the Push for Faster XRPL Transactions",
+  "summary": "Direct-to-validator testing exposed a timing problem, with the slowest 5% of ledgers taking at least 5.73 seconds to close.",
+  "source_name": "CryptoPotato",
+  "source_url": "https://cryptopotato.com/this-is-whats-happening-inside-the-push-for-faster-xrpl-transactions/",
+  "category": "crypto",
+  "published": "2026-12-31T04:56:21+00:00",
+  "collected_at": "2026-12-31T07:32:38.477750+00:00",
+  "batch": "20261231-073238"
+}
