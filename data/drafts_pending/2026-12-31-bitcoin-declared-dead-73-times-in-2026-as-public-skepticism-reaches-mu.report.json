@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-31-bitcoin-declared-dead-73-times-in-2026-as-public-skepticism-reaches-mu.md",
+  "title": "Bitcoin Declared Dead 73 Times in 2026 as Public Skepticism Reaches Multi-Year High",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "640 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "3 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "99% unique (most similar: 2026-12-13-bill-gates-assertions-regarding-ai-and-bitcoin-security-spark-industry.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 1,
+    "usefulness": 2,
+    "readability": 7,
+    "neutrality": 8,
+    "verdict": "The article relies on a logically impossible premise—reporting detailed year-end 2026 data as historical fact while operating in a prior time period—rendering its factual integrity completely invalid despite clean formatting.",
+    "overall": 4.5
+  },
+  "word_count": 640,
+  "decision": "pending"
+}

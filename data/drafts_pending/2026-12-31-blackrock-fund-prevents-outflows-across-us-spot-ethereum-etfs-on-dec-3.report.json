@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-31-blackrock-fund-prevents-outflows-across-us-spot-ethereum-etfs-on-dec-3.md",
+  "title": "BlackRock Fund Prevents Outflows Across US Spot Ethereum ETFs on Dec. 30",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "618 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "3 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "98% unique (most similar: 2026-10-07-s-p-500-touches-record-highs-amid-macro-pressures-as-crypto-markets-fa.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 4,
+    "usefulness": 4,
+    "readability": 5,
+    "neutrality": 8,
+    "verdict": "The article is severely diluted by repetitive fluff, relies on a futuristic typo ('2026'), and repeatedly fails to provide actual numeric flow data to support its claims.",
+    "overall": 5.3
+  },
+  "word_count": 618,
+  "decision": "pending"
+}

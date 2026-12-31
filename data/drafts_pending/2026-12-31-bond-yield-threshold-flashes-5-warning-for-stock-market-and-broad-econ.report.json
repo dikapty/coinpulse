@@ -1,0 +1,36 @@
+{
+  "file": "2026-12-31-bond-yield-threshold-flashes-5-warning-for-stock-market-and-broad-econ.md",
+  "title": "Bond Yield Threshold Flashes 5% Warning for Stock Market and Broad Economy Ahead of 2027",
+  "checks": {
+    "length": {
+      "ok": false,
+      "detail": "499 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "7 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "94% unique (most similar: 2026-11-20-tech-sell-off-deepens-as-white-house-threats-fail-to-halt-market-decli.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 4,
+    "usefulness": 5,
+    "readability": 4,
+    "neutrality": 6,
+    "verdict": "The piece relies heavily on circular generalities, buzzwords, and vague citations, while temporal references to late 2026/2027 feel disconnected from specific data.",
+    "overall": 4.8
+  },
+  "word_count": 499,
+  "decision": "pending"
+}
