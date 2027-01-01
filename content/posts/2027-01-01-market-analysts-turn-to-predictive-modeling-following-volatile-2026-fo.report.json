@@ -1,0 +1,36 @@
+{
+  "file": "2027-01-01-market-analysts-turn-to-predictive-modeling-following-volatile-2026-fo.md",
+  "title": "Market Analysts Turn to Predictive Modeling Following Volatile 2026 for Bitcoin and S&P 500",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "929 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "8 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "98% unique (most similar: 2026-10-16-ai-equity-selloff-deepens-as-investors-pivot-to-defensive-assets.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 8,
+    "usefulness": 7,
+    "readability": 9,
+    "neutrality": 8,
+    "verdict": "The article is well-structured and maintains a professional tone, though its heavy reliance on hyperlinked external sources for primary claims borders on lazy reporting.",
+    "overall": 8.0
+  },
+  "word_count": 929,
+  "decision": "publish"
+}

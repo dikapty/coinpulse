@@ -1,0 +1,36 @@
+{
+  "file": "2027-01-01-strategy-shifts-capital-allocation-as-treasury-holdings-remain-flat.md",
+  "title": "Strategy Shifts Capital Allocation as Treasury Holdings Remain Flat",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "769 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "2 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "99% unique (most similar: 2026-11-18-federal-reserve-expresses-heightened-concern-over-inflation-persistenc.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 6,
+    "usefulness": 8,
+    "readability": 8,
+    "neutrality": 9,
+    "verdict": "The article provides a sophisticated analysis of corporate treasury strategy, though it relies on hypothetical 2027 data that cannot be verified against real-world records.",
+    "overall": 7.8
+  },
+  "word_count": 769,
+  "decision": "publish"
+}
