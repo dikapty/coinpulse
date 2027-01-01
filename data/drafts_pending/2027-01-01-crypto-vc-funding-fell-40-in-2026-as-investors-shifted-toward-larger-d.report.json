@@ -1,0 +1,36 @@
+{
+  "file": "2027-01-01-crypto-vc-funding-fell-40-in-2026-as-investors-shifted-toward-larger-d.md",
+  "title": "Crypto VC Funding Fell 40% in 2026 as Investors Shifted Toward Larger Deals",
+  "checks": {
+    "length": {
+      "ok": false,
+      "detail": "498 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "3 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "97% unique (most similar: 2026-11-08-riot-platforms-signs-28-billion-ai-data-center-lease-with-anthropic-fo.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 10,
+    "usefulness": 8,
+    "readability": 9,
+    "neutrality": 10,
+    "verdict": "A concise, well-structured report that maintains professional distance and relies on verifiable data points without succumbing to industry hype.",
+    "overall": 9.3
+  },
+  "word_count": 498,
+  "decision": "pending"
+}

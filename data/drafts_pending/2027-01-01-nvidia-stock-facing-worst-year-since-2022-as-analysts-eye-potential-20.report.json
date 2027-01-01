@@ -1,0 +1,36 @@
+{
+  "file": "2027-01-01-nvidia-stock-facing-worst-year-since-2022-as-analysts-eye-potential-20.md",
+  "title": "Nvidia Stock Facing Worst Year Since 2022 as Analysts Eye Potential 2027 Comeback",
+  "checks": {
+    "length": {
+      "ok": false,
+      "detail": "597 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "2 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "98% unique (most similar: 2026-11-20-tech-sell-off-deepens-as-white-house-threats-fail-to-halt-market-decli.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 8,
+    "usefulness": 6,
+    "readability": 9,
+    "neutrality": 9,
+    "verdict": "The article is well-structured and objective but relies heavily on a single source and lacks specific financial data or concrete examples to justify its broad claims.",
+    "overall": 8.0
+  },
+  "word_count": 597,
+  "decision": "pending"
+}

@@ -1,0 +1,36 @@
+{
+  "file": "2027-01-01-new-york-modifies-stablecoin-listing-rules-established-in-2023-regulat.md",
+  "title": "New York Modifies Stablecoin Listing Rules Established in 2023 Regulatory Shift",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "728 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "2 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "98% unique (most similar: 2026-11-03-bitcoin-drops-alongside-treasury-yields-as-80-000-recovery-attempt-fai.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 8,
+    "usefulness": 7,
+    "readability": 6,
+    "neutrality": 10,
+    "verdict": "The article is accurate and balanced but suffers from excessive repetition and wordiness that obscures the core regulatory update.",
+    "overall": 7.8
+  },
+  "word_count": 728,
+  "decision": "publish"
+}

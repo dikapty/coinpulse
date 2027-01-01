@@ -1,0 +1,11 @@
+{
+  "id": "130a9b6f478336ec",
+  "title": "Vitalik Buterin Details Plan to Move Ethereum Wallets to Quantum-Safe Keys in One Transaction",
+  "summary": "The switch turns off a wallet's old key for good, but on one chain only. EIP-8141's current text says that key still controls the same address on other chains.",
+  "source_name": "CryptoPotato",
+  "source_url": "https://cryptopotato.com/vitalik-buterin-details-plan-to-move-ethereum-wallets-to-quantum-safe-keys-in-one-transaction/",
+  "category": "crypto",
+  "published": "2026-12-31T21:05:57+00:00",
+  "collected_at": "2027-01-01T07:45:41.319226+00:00",
+  "batch": "20270101-074540"
+}
