@@ -146,13 +146,14 @@
     "2026-12-30-aave-restricts-chainlink-deposits-while-scaling-coinbase-wrapped-bitco",
     "2026-12-30-federal-reserve-minutes-signal-aggressive-stance-as-inflation-fight-st",
     "2026-12-30-21shares-shuts-down-solana-etf-following-100-million-in-net-outflows",
-    "2027-01-01-new-york-modifies-stablecoin-listing-rules-established-in-2023-regulat"
+    "2027-01-01-new-york-modifies-stablecoin-listing-rules-established-in-2023-regulat",
+    "2026-12-29-institutional-demand-diverges-u-s-bitcoin-etfs-net-449-million-as-two-"
   ],
   "daily": {
     "2026-12-29": 2,
     "2026-12-30": 3,
     "2026-12-31": 3,
-    "2027-01-01": 2
+    "2027-01-01": 3
   },
   "polls": [
     "2026-10-21T05:52:21.201480+00:00",
@@ -165,12 +166,12 @@
     "2026-12-31": true,
     "2027-01-01": true
   },
-  "last_post_ts": 1798797334.931982,
+  "last_post_ts": 1798829721.251328,
   "articles_today": {
     "2026-12-29": 1,
     "2026-12-30": 2,
     "2026-12-31": 2,
-    "2027-01-01": 1
+    "2027-01-01": 2
   },
   "last_digest_week": "2026-W43"
 }
