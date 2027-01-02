@@ -1,8 +1,4 @@
 {
-  "day": "2027-01-01",
-  "used": 18,
-  "exhausted": [
-    "gemini-3.5-flash",
-    "gemini-3.6-flash"
-  ]
+  "day": "2027-01-02",
+  "used": 9
 }

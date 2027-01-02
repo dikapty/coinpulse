@@ -1,0 +1,36 @@
+{
+  "file": "2027-01-02-bitcoin-drops-below-48-000-as-escalating-us-iran-tensions-trigger-150-.md",
+  "title": "Bitcoin Drops Below $48,000 as Escalating US-Iran Tensions Trigger $150 Million in Derivatives Liquidations",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "639 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "7 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "98% unique (most similar: 2026-11-08-riot-platforms-signs-28-billion-ai-data-center-lease-with-anthropic-fo.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 1,
+    "usefulness": 4,
+    "readability": 8,
+    "neutrality": 8,
+    "verdict": "The article is fundamentally flawed due to hallucinated facts and an impossible future date (January 1, 2027), despite having a clear structure and neutral tone.",
+    "overall": 5.3
+  },
+  "word_count": 639,
+  "decision": "pending"
+}

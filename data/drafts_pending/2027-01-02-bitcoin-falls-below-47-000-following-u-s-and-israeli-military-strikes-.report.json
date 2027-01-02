@@ -1,0 +1,36 @@
+{
+  "file": "2027-01-02-bitcoin-falls-below-47-000-following-u-s-and-israeli-military-strikes-.md",
+  "title": "Bitcoin Falls Below $47,000 Following U.S. and Israeli Military Strikes on Iran",
+  "checks": {
+    "length": {
+      "ok": true,
+      "detail": "622 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "8 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "97% unique (most similar: 2026-11-20-tech-sell-off-deepens-as-white-house-threats-fail-to-halt-market-decli.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 1,
+    "usefulness": 2,
+    "readability": 8,
+    "neutrality": 9,
+    "verdict": "The article is well-written and structurally sound, but it entirely fails basic factual verification by reporting fictional future events (military strikes and market moves dated January 1, 2027) as real news.",
+    "overall": 5.0
+  },
+  "word_count": 622,
+  "decision": "pending"
+}

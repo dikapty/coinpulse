@@ -1,0 +1,36 @@
+{
+  "file": "2027-01-02-mercado-bitcoin-halts-withdrawals-following-40-million-security-breach.md",
+  "title": "Mercado Bitcoin Halts Withdrawals Following $40 Million Security Breach",
+  "checks": {
+    "length": {
+      "ok": false,
+      "detail": "599 words (min 600)"
+    },
+    "sources": {
+      "ok": true,
+      "detail": "3 links, sources section: True"
+    },
+    "uniqueness": {
+      "ok": true,
+      "detail": "99% unique (most similar: 2026-11-15-bitcoin-on-chain-signal-hints-at-value-level-following-1-billion-etf-o.md)"
+    },
+    "forbidden": {
+      "ok": true,
+      "detail": "clean"
+    },
+    "clickbait": {
+      "ok": true,
+      "detail": "clean"
+    }
+  },
+  "score": {
+    "facts": 4,
+    "usefulness": 7,
+    "readability": 8,
+    "neutrality": 10,
+    "verdict": "The article is well-written, objective, and explains the context effectively, but it severely fails basic fact-checking by citing a non-existent standard date (November 2, 2026) and relying on a broken/fabricated source link.",
+    "overall": 7.3
+  },
+  "word_count": 599,
+  "decision": "pending"
+}
